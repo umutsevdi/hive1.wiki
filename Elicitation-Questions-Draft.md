@@ -22,3 +22,8 @@ Rule-based?
 * Will events be displayed on the map?
 ## Services Module
 * Will services be online?
+## Conflict Resolution
+* How will the process work if parties disagree on completion?
+* Will there be a dispute resolution workflow?
+* Will evidence submission (photos, messages, etc.) be supported?
+* Can admin decisions be appealed?
