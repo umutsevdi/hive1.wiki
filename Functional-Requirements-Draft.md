@@ -65,7 +65,7 @@ to-do: new features.
 | ID | Requirement | Priority |
 |---|---|---|
 | FR-I1 | The system shall support two messaging modes: **public asynchronous threads** under Offers/Requests and **private direct messages** between matched users. | High |
-| FR-I2 | Public threads shall allow questions under each Offer/Request. | High |
+| FR-I2 | Services shall have a publicly available Q&A where users can post questions and OP can answer them. | High |
 | FR-I3 | Private messaging (“negotiation chat”) shall be available between the Provider and accepted participant(s) once a handshake is established. | High |
 | FR-I4 | Users shall receive notifications for new messages. | Medium |
 | FR-I5 | Users shall be able to report messages; admins shall be able to remove content that violates guidelines. | High |
