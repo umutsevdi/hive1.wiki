@@ -25,6 +25,7 @@ Rule-based?
 ## Services Module
 * Can services be online as well as face to face?
 * Will there be a scheduling system that allows providers to display their availability and seekers to choose accordingly?
+* Will be a cancel option after handshake confirmation?
 
 ## Conflict Resolution
 * How will the process work if parties disagree on completion?
