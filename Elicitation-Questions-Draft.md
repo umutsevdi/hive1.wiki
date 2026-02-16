@@ -20,3 +20,5 @@ Rule-based?
 * How will participant limits be managed?
 * What happens if an event is canceled?
 * Will events be displayed on the map?
+## Services Module
+* Will services be online?
