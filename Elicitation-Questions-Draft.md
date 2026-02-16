@@ -27,3 +27,7 @@ Rule-based?
 * Will there be a dispute resolution workflow?
 * Will evidence submission (photos, messages, etc.) be supported?
 * Can admin decisions be appealed?
+
+## Messaging
+* Will there be a user blocking feature?
+* Will there be anti-spam mechanisms?
