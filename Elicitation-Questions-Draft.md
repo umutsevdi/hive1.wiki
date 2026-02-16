@@ -17,7 +17,6 @@ Rule-based?
 * Will events be connected to the TimeBank system?
 * Will participation in events earn hours?
 * Can events be online?
-* Will there be an RSVP system?
 * How will participant limits be managed?
 * What happens if an event is canceled?
 * Will events be displayed on the map?
