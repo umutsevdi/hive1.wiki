@@ -11,6 +11,7 @@
 Rule-based? 
 * Can users disable recommendations?
 * What is the strategy for beginner users?
+
 ## Events Module — Elicitation Questions
 * Who can create events?
 * Will events be connected to the TimeBank system?
@@ -20,6 +21,7 @@ Rule-based?
 * How will participant limits be managed?
 * What happens if an event is canceled?
 * Will events be displayed on the map?
+
 ## Services Module
 * Can services be online as well as face to face?
 ## Conflict Resolution
@@ -27,6 +29,7 @@ Rule-based?
 * Will there be a dispute resolution workflow?
 * Will evidence submission (photos, messages, etc.) be supported?
 * Can admin decisions be appealed?
+* Will there be a scheduling system that allows providers to display their availability and seekers to choose accordingly?
 
 ## Messaging
 * Will there be a user blocking feature?
