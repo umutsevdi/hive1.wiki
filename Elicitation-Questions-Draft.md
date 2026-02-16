@@ -21,7 +21,7 @@ Rule-based?
 * What happens if an event is canceled?
 * Will events be displayed on the map?
 ## Services Module
-* Will services be online?
+* Can services be online as well as face to face?
 ## Conflict Resolution
 * How will the process work if parties disagree on completion?
 * Will there be a dispute resolution workflow?
