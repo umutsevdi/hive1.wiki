@@ -69,6 +69,10 @@ to-do: new features.
 | FR-I3 | Private messaging (“negotiation chat”) shall be available between the Provider and accepted participant(s) once a handshake is established. | High |
 | FR-I4 | Users shall receive notifications for new messages. | Medium |
 | FR-I5 | Users shall be able to report messages; admins shall be able to remove content that violates guidelines. | High |
+| FR-I6 | Users shall receive notifications when an opened forum thread receives a reply. | Medium |
+| FR-I7 | Users shall receive notifications when a forum thread they participated receives a reply. | Medium |
+| FR-I8 | Users shall receive notifications upon completion of Offers and Requests they are attending. | Medium |
+
 
 ### J. TimeBank Rules, Balance Limits & Transactions
 | ID | Requirement | Priority |
