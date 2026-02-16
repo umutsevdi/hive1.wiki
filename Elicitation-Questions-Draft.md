@@ -6,7 +6,7 @@
 * What data will recommendations be based on?
 *  * Tags
 *  * Location
-*  * Past activities (transactions, comments, forum)
+*  * Past activities (transactions, forum)
 * Will the recommendation system be:
 Rule-based? 
 * Can users disable recommendations?
@@ -35,3 +35,7 @@ Rule-based?
 ## Messaging
 * Will there be a user blocking feature?
 * Will there be anti-spam mechanisms?
+
+## TimeBank Economy
+* Will there be minimum and maximum transaction limits?
+* Are there mechanisms to prevent system abuse?
