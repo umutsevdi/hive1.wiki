@@ -24,12 +24,13 @@ Rule-based?
 
 ## Services Module
 * Can services be online as well as face to face?
+* Will there be a scheduling system that allows providers to display their availability and seekers to choose accordingly?
+
 ## Conflict Resolution
 * How will the process work if parties disagree on completion?
 * Will there be a dispute resolution workflow?
 * Will evidence submission (photos, messages, etc.) be supported?
 * Can admin decisions be appealed?
-* Will there be a scheduling system that allows providers to display their availability and seekers to choose accordingly?
 
 ## Messaging
 * Will there be a user blocking feature?
