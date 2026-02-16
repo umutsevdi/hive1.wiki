@@ -7,8 +7,6 @@
 *  * Tags
 *  * Location
 *  * Past activities (transactions, forum)
-* Will the recommendation system be:
-Rule-based? 
 * Can users disable recommendations?
 * What is the strategy for beginner users?
 
