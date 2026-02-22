@@ -28,7 +28,7 @@ https://dbdiagram.io/d/573-recap-699ab6f4bd82f5fce269908c
 
 ## Selman
  
-<img width="1146" height="1384" alt="hivedb_Selman" src="https://github.com/user-attachments/assets/325c8841-4722-4a16-b7f3-91fbb52d3e5b" />
+<img width="100%" alt="hivedb_Selman" src="https://github.com/user-attachments/assets/325c8841-4722-4a16-b7f3-91fbb52d3e5b" />
  
 **Hive Explanations: Selman**  
 **Register:**
