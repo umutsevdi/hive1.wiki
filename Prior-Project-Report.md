@@ -1,0 +1,20 @@
+## Eylül
+
+Current database:
+<img width="1974" height="2143" alt="573-recap(2)" src="https://github.com/user-attachments/assets/8f042675-0e14-4319-b4ba-83d0b62b7b55" />
+
+https://dbdiagram.io/d/573-recap-699ab6f4bd82f5fce269908c
+
+### 3rd-party real time chat (Stream Chat)
+- On **registration** the app **upserts the user** into Stream Chat so they exist in the chat system.
+- On **login or register** the backend generates and returns a **Stream Chat user token** so the frontend can connect as that user.
+- On backend startup, a loader can **clear Stream data** and **sync all DB users** to Stream. This keeps Stream users consistent with the database.
+
+### Recommendation system
+  - Learns preferences from the user’s **timebank transaction history** (tags from previously interacted services), then **scores active services** by tag match (highest weight) plus a **proximity bonus** (lokasyon olarak), returning top results.
+- If the user has no history, it falls back to “popular” active services. (bunu implement etmemiştim, şu an en son yaratılan servisleri gösteriyor, "popular" hesabı yok.)
+
+### Moderation
+- Admin endpoints support **platform statistics** (çok basit istatistikler: aktif offer, aktif request, open report sayısı falan), **user management**, **report resolution**, and tracking **user actions** (daha önce bu kullanıcıya atanan warningler, user için alınan bütün aksiyonlar).
+
+# Buraya kendi isimlerinizle eklersiniz.
