@@ -115,3 +115,11 @@ to-do: new features.
 | FR-M2 | Users shall be able to create threads with title, description, and tags; post comments; reply in threads.| Medium |
 | FR-M3 | Admins shall oversee The Commons and be able to remove posts and close threads to maintain respectful communication. | High |
 
+### N. Onboarding Module
+| ID | Requirement | Priority |
+|---|---|---|
+| FR-N1 | The system shall display a short preference-identification screen during onboarding (e.g., single-question interaction). | High |
+| FR-N2 | The system shall provide an onboarding experience that creates a perception of value immediately after registration. | High |
+| FR-N3 | The system shall promote new users within the community through visibility features. | Medium |
+| FR-N4 | The system shall highlight popular or trending services during the first login session. | Medium |
+
