@@ -27,3 +27,5 @@ https://dbdiagram.io/d/573-recap-699ab6f4bd82f5fce269908c
 <img width="100%" alt="db-scheme" src="https://github.com/user-attachments/assets/cc3064ee-f584-44ba-94e2-2d87fc300057" />
 
 # Buraya kendi isimlerinizle eklersiniz.
+
+[Hive Explanations_ Selman.md](https://github.com/user-attachments/files/25466572/Hive.Explanations_.Selman.md)
