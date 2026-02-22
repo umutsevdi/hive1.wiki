@@ -2,7 +2,7 @@
 
 Current database:
 <img width="100%" src="https://github.com/user-attachments/assets/8f042675-0e14-4319-b4ba-83d0b62b7b55" />
-<img width="100%" alt="ER_Diagram" src="https://github.com/user-attachments/assets/5c1d5812-3dcc-418d-9c71-3e940082b915" />
+
 
 https://dbdiagram.io/d/573-recap-699ab6f4bd82f5fce269908c
 
@@ -17,5 +17,10 @@ https://dbdiagram.io/d/573-recap-699ab6f4bd82f5fce269908c
 
 ### Moderation
 - Admin endpoints support **platform statistics** (çok basit istatistikler: aktif offer, aktif request, open report sayısı falan), **user management**, **report resolution**, and tracking **user actions** (daha önce bu kullanıcıya atanan warningler, user için alınan bütün aksiyonlar).
+
+## Umut
+
+<img width="100%" alt="ER_Diagram" src="https://github.com/user-attachments/assets/5c1d5812-3dcc-418d-9c71-3e940082b915" />
+
 
 # Buraya kendi isimlerinizle eklersiniz.
