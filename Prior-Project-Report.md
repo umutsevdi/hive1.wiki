@@ -22,5 +22,8 @@ https://dbdiagram.io/d/573-recap-699ab6f4bd82f5fce269908c
 
 <img width="100%" alt="ER_Diagram" src="https://github.com/user-attachments/assets/5c1d5812-3dcc-418d-9c71-3e940082b915" />
 
+## Rumeysa
+
+<img width="1554" height="774" alt="db-scheme" src="https://github.com/user-attachments/assets/cc3064ee-f584-44ba-94e2-2d87fc300057" />
 
 # Buraya kendi isimlerinizle eklersiniz.
