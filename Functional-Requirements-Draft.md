@@ -123,3 +123,6 @@ to-do: new features.
 | FR-N3 | The system shall promote new users within the community through visibility features. | Medium |
 | FR-N4 | The system shall highlight popular or trending services during the first login session. | Medium |
 
+### O. Recommendation Module
+| FR-O1 | The system shall provide personalized recommendations for services based on user preferences and behavior. | High |
+| FR-O2 |  | Medium |
