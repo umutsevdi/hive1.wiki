@@ -43,7 +43,7 @@ The Hive is a web-based standalone application designed as an open community pla
 - Handshake mechanism (mutual acceptance between Provider and Seeker)  
 - Messaging (synchronous and asynchronous)  
 - TimeBank credit management (earn, spend, and track hours)  
-- User dashboard with active offers, needs, and transaction history  
+- User dashboard with active offers, requests, and transaction history  
 - User profiles with bios, transaction history, and feedback  
 - Admin Panel for community oversight, incident reporting, and user moderation  
 - Rating and comment system for completed exchanges  
@@ -81,9 +81,7 @@ The Hive is a web-based standalone application designed as an open community pla
 
 ## 3. Specific Requirements 
 
-## 3.1 Functional Requirements (Merged)
-to-do: seeker-provider terminolojisini düzelt, numaralandırmayı düzelt, offer-ned yerine offer-request!
-to-do: new features.
+## 3.1 Functional Requirements
 
 ### A. Community Scope & Roles
 | ID | Requirement | Priority |
@@ -127,7 +125,7 @@ to-do: new features.
 | ID | Requirement | Priority |
 |---|---|---|
 | FR-F1 | The home page shall display active Offers/Requests. | High |
-| FR-F2 | Users shall be able to search, filter, and sort Offers/Requests by: tags, location, distance, type (offer/request), and text description. (to-do: date seçme özelliği) | High |
+| FR-F2 | Users shall be able to search, filter, and sort Offers/Requests by: tags, location, distance, type (offer/request), date and text description.| High |
 | FR-F3 | Search results shall display: title, image, type, location, tags. | Medium |
 
 ### G. Interactive Service Map
@@ -166,21 +164,19 @@ to-do: new features.
 | FR-J4 | When a service request is accepted, the system shall **reserve/freeze** the corresponding hours from the Seeker as “Pending Credit” until completion or cancellation. | High |
 | FR-J5 | Upon mutual confirmation of completion, the system shall deduct the agreed hours from the Seeker and add the same hours to the Provider. | High |
 | FR-J6 | The system shall prevent users with **zero available balance** from making new requests unless they earn additional hours. | Medium |
-| FR-J8 | Users with **over 10 hours stored** shall not be able to create new Offers, while still being able to participate per policy. | Medium | 
-(to-do: insufficient balance)
-| FR-J9 | The system shall display each user’s transaction history on their profile. | High |
-| FR-J10 | Admins shall be able to view global TimeBank transactions across the system. | Low |
+| FR-J7 | Users with **over 10 hours stored** shall not be able to create new Offers, while still being able to participate per policy. | Medium | 
+| FR-J8 | The system shall display each user’s transaction history on their profile. | High |
+| FR-J9 | Admins shall be able to view global TimeBank transactions across the system. | Low |
 
 ### K. Completion Confirmation, Ratings, Reviews, Reputation & Badges
 | ID | Requirement | Priority |
 |---|---|---|
 | FR-K1 | Both Provider and Seeker shall be able to confirm a service as completed after the agreed date has passed (mutual confirmation triggers the TimeBank transfer). | High |
-(to-do: in case of disagreement, admins should decide)
 | FR-K2 | After completion, both parties shall be able to rate and review the exchange and leave comments. | High |
 | FR-K3 | The review scale shall support delivery outcomes (Not Delivered / Delivered). | High |
 | FR-K4 | Ratings/reviews shall be stored and displayed publicly on user profiles. | Medium |
 | FR-K5 | The system shall award badges for milestones (e.g., newcomer, 10 completed exchanges, community helper). | Medium |
-| FR-K6 | Users shall be able to filter Offers/Needs by badge category. | Medium |
+| FR-K6 | Users shall be able to filter Offers/Requests by badge category. | Medium |
 
 ### L. Reporting, Moderation & Admin Panel
 | ID | Requirement | Priority |
