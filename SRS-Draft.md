@@ -207,8 +207,16 @@ to-do: new features.
 | FR-N4 | The system shall highlight popular or trending services during the first login session. | Medium |
 
 ### O. Recommendation Module
+| ID | Requirement | Priority |
+|---|---|---|
 | FR-O1 | The system shall provide personalized recommendations for services based on user preferences and behavior. | High |
-| FR-O2 |  | Medium |
+| FR-O2 | The system shall use badges, location proximity, and tags derived from TimeBank transactions in calculating the recommendation score. | Medium |
+| FR-O3 | The system shall support semantic similarity-based recommendations using tags and contextual matching. | Medium |
+| FR-O4 | The system shall display popular tags during the first login to guide new users. | Medium |
+| FR-O5 | The system shall support geolocation-based filtering. | Medium |
+
+
+
 
 ### 3.4 Database Requirements
 Database Schema -> TO-DO
