@@ -81,7 +81,7 @@ The Hive is a web-based standalone application designed as an open community pla
 
 ## 3. Specific Requirements 
 
-## 3.1 Functional Requirements
+### 3.1 Functional Requirements
 
 ### A. Community Scope & Roles
 | ID | Requirement | Priority |
@@ -211,7 +211,7 @@ The Hive is a web-based standalone application designed as an open community pla
 | FR-O4 | The system shall display popular tags during the first login to guide new users. | Medium |
 | FR-O5 | The system shall support geolocation-based filtering. | Medium |
 
-## 3.3 Non-Functional Requirements
+### 3.3 Non-Functional Requirements
 
 | Category | Requirement |
 |---|---|
