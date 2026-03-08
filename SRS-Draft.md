@@ -52,7 +52,7 @@ The Hive is a web-based standalone application designed as an open community pla
 
 ### 2.3 User Characteristics
 - **Community Members:** General users, non-technical people. They can offer or request services.  
-- **Moderators (Admins):** Responsible for managing reports, user bans, and service validation.  
+- **Admins:** Responsible for managing reports, user bans, and service validation.  
 - **Developers:** Technically skilled contributors maintaining the open-source platform.  
 
 ### 2.4 Constraints
@@ -68,7 +68,7 @@ The Hive is a web-based standalone application designed as an open community pla
 **Assumptions**
 - Users have reliable internet access and use compatible web browsers.  
 - Participants are expected to behave responsibly and respectfully in alignment with community guidelines.  
-- Administrators and moderators remain active in ensuring community safety and platform oversight.  
+- Administrators remain active in ensuring community safety and platform oversight.  
 - Users possess basic digital literacy to navigate and use the system.  
 
 **External Dependencies**
@@ -137,7 +137,7 @@ The Hive is a web-based standalone application designed as an open community pla
 ### H. Participation Requests, Handshake & Exchange Lifecycle
 | ID | Requirement | Priority |
 |---|---|---|
-| FR-H1 | Seekers shall be able to send interest requests to a Provider for a specific Offer. | High |
+| FR-H1 | Seekers shall be able to initiate handshakes with a Provider for a specific Offer. | High |
 | FR-H2 | Providers shall be able to accept or decline incoming participation requests. | High |
 | FR-H3 | When both parties accept, the system shall create a **confirmed handshake** linking the Offer and the Seeker. | High |
 | FR-H4 | The system shall support a negotiation mechanism (a time-boxed deal proposal) to formalize terms. | Medium |
@@ -185,7 +185,7 @@ The Hive is a web-based standalone application designed as an open community pla
 | FR-L2 | The system shall log all reports with resolution status for audit purposes. | Medium |
 | FR-L3 | Admins shall access an Admin Panel to view user statistics, active Offers/Requests, and relevant threads needed for moderation. | High |
 | FR-L4 | Admins shall be able to issue warnings, suspend/deactivate accounts, and remove content that violates guidelines. | High |
-| FR-L6 | Users shall be required to digitally acknowledge system warnings detailing community guidelines. | Medium |
+| FR-L5 | Users shall be required to digitally acknowledge system warnings detailing community guidelines. | Medium |
 
 ### M. Community Forum “The Commons”
 | ID | Requirement | Priority |
@@ -211,17 +211,27 @@ The Hive is a web-based standalone application designed as an open community pla
 | FR-O4 | The system shall display popular tags during the first login to guide new users. | Medium |
 | FR-O5 | The system shall support geolocation-based filtering. | Medium |
 
+## 3.3 Non-Functional Requirements
 
+| Category | Requirement |
+|---|---|
+| Performance | Core user interactions (loading offers/requests, posting services, sending messages) shall respond within **3 seconds under normal load**. |
+| Security | All client–server communication shall be transmitted using **HTTPS**. User passwords shall be stored using **secure hashing with salting**. |
+| Usability | A new user shall be able to **create their first Offer or Request within 5 minutes of registration** without external documentation. |
+| Reliability | The system shall ensure **consistent TimeBank transaction integrity**, preventing loss or duplication of credits. |
+| Data Integrity | All TimeBank transactions shall be **logged and auditable**, allowing administrators to review exchange history. |
+| Maintainability | The system shall use **modular architecture and documented APIs** to support open-source contributions and independent module updates. |
+| Compatibility | The platform shall function correctly on **modern web browsers on desktop and mobile devices** without requiring additional software installation. |
 
 
 ### 3.4 Database Requirements
 Database Schema -> https://github.com/umutsevdi/hive1/wiki/Database-Schema
 
 ### 3.5 Design Constraints
-- **Backend:** The backend implementation must use either Python (Django REST Framework) or Java (Spring Boot).  
-- **Database:** The system must use a relational database, specifically MySQL or PostgreSQL.  
+- **Backend:** The backend implementation must use Java (Spring Boot).  
+- **Database:** The system must use a relational database, specifically PostgreSQL.  
 - **Deployment:** The application must be containerized using Docker to enable consistent deployment environments.  
-- **Architecture:** The system shall follow a modular architecture, separating backend, frontend, and data layers for ease of maintenance.  
+- **Architecture:** The system shall follow a modular architecture separating backend services, frontend clients (web and mobile), shared frontend logic, and data storage layers to support maintainability and code reuse.
 - **Version Control:** Source code must be maintained in a Git-based repository to support collaborative development and version tracking.  
 
 ---
