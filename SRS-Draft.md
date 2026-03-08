@@ -215,7 +215,7 @@ The Hive is a web-based standalone application designed as an open community pla
 
 
 ### 3.4 Database Requirements
-Database Schema -> TO-DO
+Database Schema -> https://github.com/umutsevdi/hive1/wiki/Database-Schema
 
 ### 3.5 Design Constraints
 - **Backend:** The backend implementation must use either Python (Django REST Framework) or Java (Spring Boot).  
