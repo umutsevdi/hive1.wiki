@@ -20,14 +20,15 @@
 <img width="289" height="626" alt="Ekran Resmi 2026-03-08 22 06 39" src="https://github.com/user-attachments/assets/32449f08-7d14-41b6-aa3f-c69f027e0e81" />
 
 
-## Community Screens (Events & Forums)
+## Community Screens (Events)
 <img width="289" height="625" alt="Ekran Resmi 2026-03-08 22 07 37" src="https://github.com/user-attachments/assets/bcde265f-de8b-443b-ba4c-edfb77680096" />
 <img width="290" height="627" alt="Ekran Resmi 2026-03-08 22 07 57" src="https://github.com/user-attachments/assets/7e881fe7-5da6-45be-bb55-9cb5a616b97e" />
 <img width="289" height="624" alt="Ekran Resmi 2026-03-08 22 08 14" src="https://github.com/user-attachments/assets/bb0c1f59-d9f4-4b48-bc21-6df2242f2d19" />
 
+## Community Screens (Forums)
 
 <img width="286" height="625" alt="Ekran Resmi 2026-03-08 22 08 38" src="https://github.com/user-attachments/assets/065e7ea2-6a05-4033-be37-d68cde033392" />
-
+<img width="288" height="623" alt="Ekran Resmi 2026-03-08 22 20 53" src="https://github.com/user-attachments/assets/ea6bf949-4381-45d8-a5f0-69944665b978" />
 <img width="288" height="628" alt="Ekran Resmi 2026-03-08 22 09 30" src="https://github.com/user-attachments/assets/87ef9522-fb6c-4fa2-822b-0e923ea2e1eb" />
 
 
