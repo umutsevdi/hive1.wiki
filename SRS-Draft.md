@@ -246,4 +246,4 @@ Database Schema -> TO-DO
 | User Dashboard | A personalized interface that shows a member’s active Offers, Requests, TimeBank balance, and transaction history. |
 
 ### 4.2 Supporting Information
-User Stories -> TO-DO
+UI Scenerio and Mockup Screens -> https://github.com/umutsevdi/hive1/wiki/UI-Scenarios-&-Mockup-Screens
