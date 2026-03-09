@@ -1,7 +1,7 @@
 # Using the Hive1 First Milestone APK
 
 > [!WARNING]
-> This APK is a shared Android development build, not a final store build. Developers can install it once and use it with their own local backend.
+> This APK is a shared Android development build, not a final store build. Developers can install it once and use it with their preferred backend (local or deployed).
 
 ## What each developer needs
 
@@ -16,14 +16,37 @@
 2. Open the APK and allow installation from unknown sources if Android asks.
 3. Install the app.
 
-## Developer workflow
+## Developer Workflow
 
-1. Start the backend on your own computer. (To build the app: https://github.com/umutsevdi/hive1/wiki#building-from-source)
-2. Find your computer's local IP address on the network your phone will use.
-3. Set `EXPO_PUBLIC_API_HOST` in `apps/mobile/.env` to that address, for example `http://192.168.1.50:8080`.
-4. From the `apps` directory, run `yarn mobile`.
-5. Connect the phone to the same Wi-Fi network or hotspot as the computer running the backend.
-6. Open the installed development build on the phone.
+1. Choose which backend you want to use:
+
+- a local backend running on your own computer
+- or a publicly reachable deployed backend
+
+2. If you are using a local backend, start it on your own computer. Build instructions: [Building From Source](https://github.com/umutsevdi/hive1/wiki#building-from-source)
+3. If you are using a local backend, find your computer's local IP address on the network your phone will use.
+4. Set `EXPO_PUBLIC_API_HOST` in `apps/mobile/.env` to the backend URL.
+
+For a local backend, use something like:
+
+```env
+EXPO_PUBLIC_API_HOST=http://192.168.1.50:8080
+```
+
+For a deployed backend, use this:
+
+```env
+EXPO_PUBLIC_API_HOST=https://hive1.umutsevdi.com/api
+```
+
+5. From the `apps` directory, run:
+
+```bash
+yarn mobile
+```
+
+6. If you are using a local backend, connect the phone to the same Wi-Fi network or hotspot as the computer running the backend.
+7. Open the installed development build on the phone.
 
 ## Important behavior
 
