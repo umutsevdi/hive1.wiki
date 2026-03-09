@@ -61,6 +61,7 @@ handshake2/conv-2
 <img width="290" height="630" alt="Ekran Resmi 2026-03-08 21 46 41" src="https://github.com/user-attachments/assets/833e39d1-a7ab-4340-b7a7-b1883863044c" />
 <img width="292" height="627" alt="Ekran Resmi 2026-03-08 21 48 08" src="https://github.com/user-attachments/assets/3f9a971c-0bfb-4a69-a148-8d278c784fca" />
 
+Mobile Mockup Designs in Figma: https://best-spice-50438328.figma.site
 
 # Web Pages
 
