@@ -225,7 +225,7 @@ The Hive is a web-based standalone application designed as an open community pla
 
 
 ### 3.4 Database Requirements
-Database Schema -> https://github.com/umutsevdi/hive1/wiki/Database-Schema
+Database Schema -> https://github.com/umutsevdi/hive1/wiki/10-UML-Diagrams
 
 ### 3.5 Design Constraints
 - **Backend:** The backend implementation must use Java (Spring Boot).  
@@ -256,4 +256,4 @@ Database Schema -> https://github.com/umutsevdi/hive1/wiki/Database-Schema
 | User Dashboard | A personalized interface that shows a member’s active Offers, Requests, TimeBank balance, and transaction history. |
 
 ### 4.2 Supporting Information
-UI Scenerio and Mockup Screens -> https://github.com/umutsevdi/hive1/wiki/UI-Scenarios-&-Mockup-Screens
+UI Scenerio and Mockup Screens -> https://github.com/umutsevdi/hive1/wiki/11-UI-Scenario-&-Mockup-Screens
