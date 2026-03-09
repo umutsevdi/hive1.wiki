@@ -63,3 +63,16 @@ handshake2/conv-2
 
 
 # Web Pages
+
+## Home Screen & Services
+<img width="%100" alt="image" src="https://github.com/user-attachments/assets/274329e1-ba13-436f-838a-09cffb30e15e" />
+
+<img width="%100" alt="image" src="https://github.com/user-attachments/assets/1888795a-4540-4526-b943-af0411ca2084" />
+
+<img width="%100" alt="image" src="https://github.com/user-attachments/assets/dc585087-9850-4b42-a450-535eee2433bd" />
+
+
+## Profile Screen
+<img width="%100" alt="image" src="https://github.com/user-attachments/assets/4d9a728e-1c3a-4bfb-ba00-ba6ec8028673" />
+
+
