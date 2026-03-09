@@ -75,4 +75,29 @@ handshake2/conv-2
 ## Profile Screen
 <img width="%100" alt="image" src="https://github.com/user-attachments/assets/4d9a728e-1c3a-4bfb-ba00-ba6ec8028673" />
 
+# Demo Scenario: Nubia in İstanbul
+
+## Character
+- Nubia is 25 years old and has a degree in arts.
+- She loves music, especially woodwind instruments like the flute and clarinet.
+- She first learned about the ney in a Turkish music workshop at her university, later bought one online, and watched tutorials to learn the basics.
+- She enjoys the instrument but still does not know how to properly care for or maintain it, which is why Hasan Yilmaz's service feels especially relevant to her.
+- She comes to İstanbul to visit a friend and will stay for a few days.
+- Since she has some free time, she wants to discover useful and interesting local services in the city.
+
+## Demo Flow
+- Nubia opens the mobile app and logs into her account.
+- She searches for `İstanbul`.
+- She moves the map to İstanbul and browses the available services.
+- She notices the `Ney maintenance and care` service offered by Hasan Yilmaz and likes it.
+- She tries to accept the service, but the app blocks her because she has not completed a review for a previous service she received.
+- She goes to her previous service history, completes the missing review, and returns to the service.
+- She starts a handshake request and sends a proposed date.
+- Hasan rejects the first date, so Nubia sends another one.
+- They agree on the second date and confirm the handshake.
+- Later, Nubia's phone battery dies.
+- She opens the web app on her computer and logs into the same account.
+- She continues browsing the forum from the web interface.
+
+
 
