@@ -76,6 +76,8 @@ Mobile Mockup Designs in Figma: https://best-spice-50438328.figma.site
 ## Profile Screen
 <img width="%100" alt="image" src="https://github.com/user-attachments/assets/4d9a728e-1c3a-4bfb-ba00-ba6ec8028673" />
 
+Web Mockup Designs in Figma: https://crab-fly-52558996.figma.site
+
 # Demo Scenario: Nubia in İstanbul
 
 ## Character
