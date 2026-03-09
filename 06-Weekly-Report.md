@@ -16,8 +16,8 @@ This page contains weekly updates about project's progress.
     - [x] Set up project for back-end, mobile, and front-end application.
 - [x] [Implement Database Design](https://github.com/umutsevdi/hive1/issues/15)
 - [ ] [Set up pipeline](https://github.com/umutsevdi/hive1/issues/17)
-    - [ ] ** PLANNED FOR SPRINT 2** [Set up pipeline - workflows](https://github.com/umutsevdi/hive1/issues/37)
-    - [ ] ** PLANNED FOR SPRINT 2** [Set up pipeline - Dockerization](https://github.com/umutsevdi/hive1/issues/39)
+    - [ ] **PLANNED FOR SPRINT 2** [Set up pipeline - workflows](https://github.com/umutsevdi/hive1/issues/37)
+    - [ ] **PLANNED FOR SPRINT 2** [Set up pipeline - Dockerization](https://github.com/umutsevdi/hive1/issues/39)
     - [ ] **PLANNED FOR SPRINT 3** [Produce APK for mobile project](https://github.com/umutsevdi/hive1/issues/133)
 
 
