@@ -5,6 +5,8 @@ This page contains weekly updates about project's progress.
 > [!NOTE]
 > Meeting notes are available at [GitHub Project Status Updates Panel](https://github.com/users/umutsevdi/projects/3/views/1?pane=info).
 
+<img width="1505" height="697" alt="image" src="https://github.com/user-attachments/assets/c9aad735-b4d0-4e2d-b157-0475dc9b5b41" />
+
 ## Sprint 1
 
 - [x] [Write Elicitation Questions](https://github.com/umutsevdi/hive1/issues/1)
