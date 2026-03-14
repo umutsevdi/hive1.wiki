@@ -143,7 +143,7 @@
 
 **Main contributions:** Designed UI/UX of mobile and web applications. Implemented features to mobile.
 
-**Code-related significant issues:** Issues you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. Provide relevant PRs and commits.
+**Code-related significant issues:** Designing of the project’s user interface, turning high-quality designs into working mobile and web components. Centered on building a responsive layout—including the dock, header, and side menus while developing key mobile features like the Home page, Map tools, Community pages and Profile screens. In addition to building new features, design decisions were resolved regarding date selection and service detail pages.
 
 - [Add Scenarios & Mockups Page](https://github.com/umutsevdi/hive1/issues/121)
 - [Community Page ](https://github.com/umutsevdi/hive1/issues/87)
@@ -168,7 +168,7 @@
 - [Services UI Improvements](https://github.com/umutsevdi/hive1/issues/67)
 - [Web page header & left menu design improvement](https://github.com/umutsevdi/hive1/issues/84)
 
-**Non-code-related significant issues:** Issues you have personally resolved or reviewed, with brief explanations.
+**Non-code-related significant issues:** By writing the elicitation questions and project reports, the user needs were clearly defined and all previous design decisions were well-documented. This helped the team stay on track and kept the whole development process organized from start to finish.
 
 - [Create project report of prior versions](https://github.com/umutsevdi/hive1/issues/19)
 - [Write Elicitation Questions](https://github.com/umutsevdi/hive1/issues/1)
@@ -179,7 +179,7 @@
     - Feature/ee/125/implement mobile service components
     - Feature/ee/60/improve map functionality
 
-**Additional information:** Any additional tasks performed not listed above.
+**Additional information:** The local mobile setup was handled and kept in good shape so development could happen without any interruptions. Contribution to the project's quality continued through reviewing and merging pull requests.
 
 ## [Selman Esat Doğan](https://github.com/Selman-Dogan)
 
