@@ -78,50 +78,50 @@ The plan should be updated to include provider date selection, terminology chang
 |----|-------------|----------|--------|---------------|
 | **A. Community scope & roles** |
 | FR-A1 | System owner can assign/revoke admin privileges | High | Not yet met | Admin role management not implemented. |
-| FR-A2 | Visitors must create account and authenticate to participate | High | Partially met | Auth (register, login, renew) exists; participation gating may not be enforced everywhere. |
+| FR-A2 | Visitors must create account and authenticate to participate | High | Partially met | Auth (register, login, renew) exists; participation gating is not be enforced. |
 | **B. User registration, identity & account lifecycle** |
 | FR-B1 | New users register with valid email and password | High | Fully met | Implemented via `/auth/register`; front-end uses shared auth client. |
 | FR-B2 | Identity verification via email during sign-up | High | Not yet met | Email verification flow not in place. |
-| FR-B3 | Users can deactivate their accounts | Low | Partially met | User delete/update exists in backend; deactivation semantics may differ. |
+| FR-B3 | Users can deactivate their accounts | Low | Partially met | User delete/update exists in backend. |
 | **C. Profiles & user dashboard** |
-| FR-C1 | Profile page: full name, photo, bio, interests (tags), location | High | Partially met | Profile and user data in backend; front-end profile page exists; full fields may vary. |
-| FR-C2 | Users can edit profile (name, bio, location, tags) | High | Partially met | Backend supports user update; front-end editing may be partial. |
-| FR-C3 | View other users’ profiles and reputation (ratings/badges) | Medium | Not yet met | User preview endpoint exists; reputation/badges not implemented. |
+| FR-C1 | Profile page: full name, photo, bio, interests (tags), location | High | Partially met | Profile and user data in backend; front-end profile page exists but not connected to backend. |
+| FR-C2 | Users can edit profile (name, bio, location, tags) | High | Partially met | Backend supports user update. |
+| FR-C3 | View other users’ profiles and reputation (ratings/badges) | Medium | Not yet met | User preview endpoint exists; badges are not implemented. |
 | FR-C4 | Display TimeBank balance on profile/dashboard | High | Not yet met | TimeBank and balance not implemented. |
 | FR-C5 | User notification center with recent changes and actions | Medium | Partially met | Notifications/inbox API in backend (list, count, mark read); not yet on frontend. |
 | **D. Offers / requests posting & management** |
-| FR-D1 | Create posts as Offer or Request | High | Partially met | Service/post types in shared types and likely backend; full flow may be partial. |
-| FR-D2 | Edit and delete only own Offers/Requests | High | Partially met | Depends on full CRUD for services; ownership checks required. |
-| FR-D3 | Posts include title, description, type, location, participants, duration, availability, tags | High | Partially met | Data model in shared types; backend and UI may not cover all fields. |
-| FR-D4 | Auto-archive expired Offers/Requests | Medium | Not yet met | Expiry/archiving logic not in place. |
-| FR-D5 | Individual post pages with full details, participants, discussions | High | Partially met | Forum-style threads exist; service-specific post pages may be partial. |
+| FR-D1 | Create posts as Offer or Request | High | Partially met | Only front-end implemented with mock data. |
+| FR-D2 | Edit and delete only own Offers/Requests | High | Not yet met | Not implemented. |
+| FR-D3 | Posts include title, description, type, location, participants, duration, availability, tags | High | Partially met | Data model in implemented in front-end shared types. |
+| FR-D4 | Auto-archive expired Offers/Requests | Medium | Not yet met | Expiry logic not in place. |
+| FR-D5 | Individual post pages with full details, participants, discussions | High | Partially met | Implemented in front-end with mock data.|
 | **E. Semantic tagging** |
-| FR-E1 | At least one semantic tag when creating Offer/Request | High | Partially met | Tag search and by-id in backend; enforcement on create may be partial. |
-| FR-E2 | Tags shown as filterable in search and Service Map | High | Partially met | Tags API exists; filterable search and map UI not fully there. |
+| FR-E1 | At least one semantic tag when creating Offer/Request | High | Partially met | Tag search exists in backend but does not fully work as intended. |
+| FR-E2 | Tags shown as filterable in search and Service Map | High | Partially met | Tags API exists, filterable search and map UI do not exist. |
 | FR-E3 | Tag selection via external semantic source | Medium | Not yet met | External semantic source not integrated. |
 | **F. Search, filter, sort & discovery** |
-| FR-F1 | Home page displays active Offers/Requests | High | Partially met | Depends on listing endpoint and home UI. |
-| FR-F2 | Search, filter, sort by tags, location, distance, type, date, text | High | Partially met | Backend tag search; full search/filter/sort not complete. |
-| FR-F3 | Search results show title, image, type, location, tags | Medium | Partially met | Depends on FR-F2 and listing response shape. |
+| FR-F1 | Home page displays active Offers/Requests | High | Partially met | Only front-end implemented with mock data. |
+| FR-F2 | Search, filter, sort by tags, location, distance, type, date, text | High | Partially met | Backend tag search exits, full search not complete. |
+| FR-F3 | Search results show title, image, type, location, tags | Medium | Partially met | Implemeted with mock data and string tags. |
 | **G. Interactive service map** |
-| FR-G1 | Display Offers/Requests on interactive map by approximate location | High | Not yet met | Map and geolocation not implemented. |
-| FR-G2 | Map supports clustering for readability | Medium | Not yet met | Depends on FR-G1. |
+| FR-G1 | Display Offers/Requests on interactive map by approximate location | High | Partially met  | Map service partially implemented in front-end. |
+| FR-G2 | Map supports clustering for readability | Medium | Not yet met | -|
 | **H. Participation requests, handshake & exchange lifecycle** |
-| FR-H1 | Seekers can initiate handshakes with Provider for an Offer | High | Partially met | Architecture defined; implementation in progress. |
-| FR-H2 | Providers can accept or decline participation requests | High | Partially met | Terminology/UX (e.g. “reject”) to be refined per customer feedback. |
+| FR-H1 | Seekers can initiate handshakes with Provider for an Offer | High | Partially met | Only architecture defined. |
+| FR-H2 | Providers can accept or decline participation requests | High | Partially met | UX will be refined per customer feedback. |
 | FR-H3 | Mutual accept creates confirmed handshake (Offer–Seeker link) | High | Partially met | Designed; implementation in progress. |
-| FR-H4 | Negotiation mechanism (time-boxed deal proposal) | Medium | Not yet met | Not implemented. |
+| FR-H4 | Negotiation mechanism (time-boxed deal proposal) | Medium | Partially met | Designed; implementation in progress. |
 | **I. Messaging & notifications** |
-| FR-I1 | Public threads under Offers/Requests and private DMs between matched users | High | Partially met | Forum (public threads) exists; private DMs not in place. |
-| FR-I2 | Public Q&A per service; OP can answer | High | Partially met | Forum reply flow supports similar behavior; service-scoped Q&A may be partial. |
+| FR-I1 | Public threads under Offers/Requests and private DMs between matched users | High | Partially met | Designed. |
+| FR-I2 | Public Q&A per service; OP can answer | High | Partially met |  Designed. |
 | FR-I3 | Private “negotiation chat” after handshake | High | Not yet met | Private messaging not implemented. |
-| FR-I4 | Notifications for new messages | Medium | Partially met | Notification backend exists; not exposed on frontend; message triggers TBD. |
+| FR-I4 | Notifications for new messages | Medium | Not yet met  | Messaging not implemented yet. |
 | FR-I5 | Users can report messages; admins can remove content | High | Not yet met | Reporting and admin moderation not implemented. |
-| FR-I6–I8 | Notifications for thread replies, participation, completion | Medium | Partially met | Backend inbox; event-driven notifications and frontend not complete. |
+| FR-I6–I8 | Notifications for thread replies, participation, completion | Medium | Partially met | Backend endpoints are implemeted; front-end is not implemented. |
 | **J. TimeBank rules, balance & transactions** |
 | FR-J1–J9 | TimeBank credit, transactions, reserve/freeze, completion transfer, history, limits, admin view | High/Medium/Low | Not yet met | TimeBank and transaction logic not implemented. |
 | **K. Completion, ratings, reviews, reputation & badges** |
-| FR-K1 | Mutual confirmation of completion after agreed date (triggers transfer) | High | Not yet met | Depends on TimeBank and handshake completion flow. |
+| FR-K1 | Mutual confirmation of completion after agreed date (triggers transfer) | High | Not yet met | -|
 | FR-K2 | Both parties can rate, review, leave comments after completion | High | Not yet met | Reviews and media (photos/videos) per customer feedback not in place. |
 | FR-K3 | Review scale: Not Delivered / Delivered | High | Not yet met | Not implemented. |
 | FR-K4–K6 | Public ratings on profiles; badges; filter by badge | Medium | Not yet met | Reputation and badges not implemented. |
@@ -129,10 +129,10 @@ The plan should be updated to include provider date selection, terminology chang
 | FR-L1–L5 | Report content, audit log, admin panel, warnings, suspend, remove content, acknowledge warnings | High/Medium | Not yet met | Moderation and admin panel not implemented. |
 | **M. Community forum “The Commons”** |
 | FR-M1 | Dedicated community forum for general discussion | High | Fully met | Forum (create, read, update, reply, close) in backend and used from front-end. |
-| FR-M2 | Create threads (title, description, tags); comments and replies | Medium | Partially met | Forum threads and replies exist; tags on threads may be partial. |
-| FR-M3 | Admins oversee forum; remove posts, close threads | High | Partially met | Close thread in backend; admin roles and remove-post not in place. |
+| FR-M2 | Create threads (title, description, tags); comments and replies | Medium | Partially met | Forum threads and replies exist, tags on threads do not work. |
+| FR-M3 | Admins oversee forum; remove posts, close threads | High | Not yet met | - |
 | **N. Onboarding module** |
-| FR-N1–N4 | Preference screen, perceived value, new-user visibility, trending services on first login | High/Medium | Not yet met | Onboarding flow not implemented. |
+| FR-N1–N4 | Preference screen, perceived value, new-user visibility, trending services on first login | High/Medium | Partially met | Onboarding flow designed. |
 | **O. Recommendation module** |
 | FR-O1–O5 | Personalized recommendations, badges/location/tags, semantic similarity, popular tags, geolocation | High/Medium | Not yet met | Recommendation logic and UI not implemented. |
 
