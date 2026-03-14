@@ -143,7 +143,7 @@
 
 **Main contributions:** Designed UI/UX of mobile and web applications. Implemented features to mobile.
 
-**Code-related significant issues:** Designing of the project’s user interface, turning high-quality designs into working mobile and web components. Centered on building a responsive layout—including the dock, header, and side menus while developing key mobile features like the Home page, Map tools, Community pages and Profile screens. In addition to building new features, design decisions were resolved regarding date selection and service detail pages.
+**Code-related significant issues:** Designing of the project’s user interface, turning high-quality designs into working mobile and web components through Material UI components. Centered on building a responsive layout—including the dock, header, and side menus while developing key mobile features like the Home page, Map tools, Community pages and Profile screens. In addition to building new features, design decisions were resolved regarding date selection and service detail pages.
 
 - [Add Scenarios & Mockups Page](https://github.com/umutsevdi/hive1/issues/121)
 - [Community Page ](https://github.com/umutsevdi/hive1/issues/87)
