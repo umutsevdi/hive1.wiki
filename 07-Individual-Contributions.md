@@ -1,9 +1,5 @@
 # Individual Contributions
 
-> [!CAUTION]
-> INDIVIDUAL CONTRIBUTION
-> Complete your section.
-
 ## [Eylül Erdinç](https://github.com/eylul-commits) 
 
 **Member:** Eylül Erdinç
