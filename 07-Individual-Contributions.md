@@ -4,11 +4,11 @@
 
 **Member:** Eylül Erdinç
 
-**Responsibilities:** Presentation, Product Owner, Front-end, Mobile
+**Responsibilities:** Presentation, Front-end, Mobile
 
-**Main contributions:** Contributed to front-end and mobile development.
+**Main contributions:** Contributed to front-end development, mobile development and architecture decisions.
 
-**Code-related significant issues:** Issues you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. Provide relevant PRs and commits.
+**Code-related significant issues:** This is the list of the issues I've worked on during our work:
 
 - [Use Consistent Mock Data](https://github.com/umutsevdi/hive1/issues/141)
 - [Mobile UI Improvements](https://github.com/umutsevdi/hive1/issues/139)
@@ -22,11 +22,14 @@
 - [Implement Database Design](https://github.com/umutsevdi/hive1/issues/15)
 - [Env file difference problem](https://github.com/umutsevdi/hive1/issues/108)
 
-**Non-code-related significant issues:** Issues you have personally resolved or reviewed, with brief explanations.
+**Non-code-related significant issues:** 
 
-- [Write a detailed User Scenario](https://github.com/umutsevdi/hive1/issues/63)
-- [Revise Software Requirements](https://github.com/umutsevdi/hive1/issues/119)
--  [Create project report of prior versions](https://github.com/umutsevdi/hive1/issues/19     )
+- I created the main user scenario we used for our presentation:
+ [Write a detailed User Scenario](https://github.com/umutsevdi/hive1/issues/63)
+- After we completed the initial SRS draft, I revised the document to refine the requirements and improve the overall structure:
+ [Revise Software Requirements](https://github.com/umutsevdi/hive1/issues/119) 
+- We also created a report from our repositories from last semester’s class so we could review each other’s ideas and implement the ones we liked:
+ [Create project report of prior versions](https://github.com/umutsevdi/hive1/issues/19)
 
 **Pull requests:** 
 
@@ -63,8 +66,6 @@
     - fix: deployment
     - fix: pipeline workflows
 
-**Additional information:** Any additional tasks performed not listed above.
-
 
 ## [Umut Can Sevdi](https://github.com/umutsevdi) 
 
@@ -72,9 +73,9 @@
 
 **Responsibilities:** Back-end, Project Management, CI/CD(DevOps), Maintenance
 
-**Main contributions:** Contributed to back-end development and maintained web-server.
+**Main contributions:** Contributed to back-end development, maintained web-server and architecture decisions.
 
-**Code-related significant issues:** Issues you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. Provide relevant PRs and commits.
+**Code-related significant issues:** 
 
 - [Pre Release Version of Software](https://github.com/umutsevdi/hive1/issues/124)
 - [Setup a Linux Server to Deploy](https://github.com/umutsevdi/hive1/issues/80)
@@ -89,7 +90,7 @@
 - [Implement Database Design](https://github.com/umutsevdi/hive1/issues/15)
 - [Env file difference problem](https://github.com/umutsevdi/hive1/issues/108)
 
-**Non-code-related significant issues:** Issues you have personally resolved or reviewed, with brief explanations.
+**Non-code-related significant issues:** 
 
 - [Project Plan & Communication Plan and Responsibility Assignment Matrix](https://github.com/umutsevdi/hive1/issues/123)
 - [Extract Reports](https://github.com/umutsevdi/hive1/issues/122)
@@ -129,15 +130,13 @@
     - Feature/ee/21/register and login
     - Added TypeScript API layer (FFI) for controllers
 
-**Additional information:** Any additional tasks performed not listed above.
-
 ## [Rumeysa Akgün İleri](https://github.com/rumeysaai)
 
 **Member:** Rumeysa Akgün İleri
 
 **Responsibilities:** Software Design, UI/UX Design, Mobile, Front-end
 
-**Main contributions:** Designed UI/UX of mobile and web applications. Implemented features to mobile.
+**Main contributions:** Contributed to the UI/UX design of mobile, UI/UX design of web applications and architecture decisions.
 
 **Code-related significant issues:** Designing of the project’s user interface, turning high-quality designs into working mobile and web components through Material UI components. Centered on building a responsive layout—including the dock, header, and side menus while developing key mobile features like the Home page, Map tools, Community pages and Profile screens for both mobile and web screens. In addition to building new features, design decisions were resolved regarding date selection, handshake flow and service detail pages.
 
@@ -183,7 +182,7 @@
 
 **Responsibilities:** Testing, Documentation
 
-**Main contributions:** Contributed to tests and design decisions.
+**Main contributions:** Contributed to tests and architecture decisions.
 
 **Code-related significant issues:** My code related contributions to the project are implementing the FFI integration, generating mock data for the initial presentation, and contributing to the database design process. The FFI implementation enabled communication between components written in different languages, ensuring proper interoperability within the system. Mock data was generated to simulate realistic application usage during the early presentation and testing phases. In addition, I wrote the initial unit tests for the ForumService and UserService modules to ensure correct functionality and improved reliability.
 
