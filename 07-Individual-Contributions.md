@@ -183,7 +183,7 @@
 
 **Responsibilities:** Testing, Documentation
 
-**Main contributions:** Contributed to tests.
+**Main contributions:** Contributed to tests and design decisions.
 
 **Code-related significant issues:** My code related contributions to the project are implementing the FFI integration, generating mock data for the initial presentation, and contributing to the database design process. The FFI implementation enabled communication between components written in different languages, ensuring proper interoperability within the system. Mock data was generated to simulate realistic application usage during the early presentation and testing phases. In addition, I wrote the initial unit tests for the ForumService and UserService modules to ensure correct functionality and improved reliability.
 
