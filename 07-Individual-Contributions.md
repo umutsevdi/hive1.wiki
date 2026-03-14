@@ -189,13 +189,13 @@
 
 **Main contributions:** Contributed to tests.
 
-**Code-related significant issues:** Issues you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. Provide relevant PRs and commits.
+**Code-related significant issues:** My code related contributions to the project are implementing the FFI integration, generating mock data for the initial presentation, and contributing to the database design process. The FFI implementation enabled communication between components written in different languages, ensuring proper interoperability within the system. Mock data was generated to simulate realistic application usage during the early presentation and testing phases. In addition, I wrote the initial unit tests for the ForumService and UserService modules to ensure correct functionality and improved reliability.
 
 -  [Generate mock data for the initial presentation](https://github.com/umutsevdi/hive1/issues/64)
 -  [FFI Implementation](https://github.com/umutsevdi/hive1/issues/32)
 -  [Implement Database Design](https://github.com/umutsevdi/hive1/issues/15)
 
-**Non-code-related significant issues:** Issues you have personally resolved or reviewed, with brief explanations.
+**Non-code-related significant issues:** I prepared a report of my project from the last semester and the handshake system of my old project became the basis for the handshake system of this one.
 
 -  [Create project report of prior versions](https://github.com/umutsevdi/hive1/issues/19     )
 
@@ -204,5 +204,4 @@
 - Created Pull Requests:
     - Added TypeScript API layer (FFI) for controllers #34
 
-**Additional information:** Any additional tasks performed not listed above.
 
