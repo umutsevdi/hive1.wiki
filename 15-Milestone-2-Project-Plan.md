@@ -310,5 +310,42 @@
 - **Status:** Closed (completed)
 - **Issue:** #225
 
+## Semantic Tag and Recommendation System
+**Due date:** April 13, 2026  
+**Completion:** 40% (at the time of the completion date)
+ 
+### Open issues
+
+#### Implement Semantic Tagging Support
+- **Progress:** 3 / 4
+- **Label:** requirement
+- **Description:** Implement a functional requirement
+- **Status:** Open
+- **Issue:** #10
+
+#### Add relational semantic tag search
+- **Label:** enhancement
+- **Description:** New feature or request
+- **Status:** Open
+- **Issue:** #59
+
+#### Implement Reccomendation Algorithm Backend
+- **Label:** requirement
+- **Description:** Implement a functional requirement
+- **Status:** Open
+
+### Closed issues
+
+#### Implement Semantic Tagging Support - frontend
+- **Label:** requirement
+- **Description:** Implement a functional requirement
+- **Status:** Closed (completed)
+- **Issue:** #144
+
+#### Implement Semantic Tagging Support - mobile
+- **Label:** requirement
+- **Description:** Implement a functional requirement
+- **Status:** Closed (completed)
+- **Issue:** #145
 
 
