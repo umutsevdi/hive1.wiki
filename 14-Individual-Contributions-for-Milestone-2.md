@@ -335,6 +335,14 @@ This endpoint is called via `API.handshake.review.getUserReviews(id)` in the sha
 
 **Code-related significant issues:**
 
+*Sprint 8*
+
+- [Chat page frontend enhancements](https://github.com/umutsevdi/hive1/issues/273)
+--[Chat preview update] (https://github.com/umutsevdi/hive1/issues/276)
+--[Handshake messages sorting](https://github.com/umutsevdi/hive1/issues/275)
+- [Fix: Review in profile page](https://github.com/umutsevdi/hive1/issues/291)
+- [Fix: Event date picker & map view change](https://github.com/umutsevdi/hive1/issues/283)
+
 *Sprint 7*
 
 - [Implement Review System - mobile](https://github.com/umutsevdi/hive1/issues/79)
