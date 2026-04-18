@@ -502,5 +502,3 @@ This endpoint is consumed via `API.event.create()` in the shared client and used
   - feature/sed/231/review-thanks-message (#265)
 - Reviewed & Merged Pull Requests:
   - *(No additional PRs reviewed outside those listed above)*
-
-**Additional information:** OPIONAL
