@@ -337,6 +337,7 @@ This endpoint is called via `API.handshake.review.getUserReviews(id)` in the sha
 
 *Sprint 8*
 
+- [Implement Questions in Service Detail page - web](https://github.com/umutsevdi/hive1/issues/252)
 - [Chat page frontend enhancements](https://github.com/umutsevdi/hive1/issues/273)
 - [Chat preview update](https://github.com/umutsevdi/hive1/issues/276)
 - [Handshake messages sorting](https://github.com/umutsevdi/hive1/issues/275)
