@@ -141,6 +141,7 @@ This endpoint is called from the shared `API.service.search()` wrapper (`apps/sh
   - fix/ra/273/chat-page-enhancements (#281)
   - fix/ra/291/reviews-profile-page (#295)
   - feature/sed/231/review-thanks-message (#265)
+
   *Notable conflict:* During the mobile review PR, a merge conflict arose in `apps/mobile/package.json` and the shared API types due to concurrent changes in the development branch. Resolved by rebasing onto the latest development branch and aligning the dependency versions.
 
 **Additional information:** Managed the mobile local setup and APK build configuration (EAS), ensuring the team could test on physical devices throughout development.
@@ -279,7 +280,9 @@ The service enforces business rules: a user cannot send a handshake on their own
   - fix/ra/273/chat-page-enhancements (#281)
   - fix/ra/291/reviews-profile-page (#295)
   - feature/sed/231/review-thanks-message (#265)
-  *Notable conflict:* The timebank bug-fix PR conflicted with a concurrent service-creation refactor on the development branch. Resolved by coordinating rebase order with the team to ensure both sets of business-rule changes were applied correctly.
+
+  *Notable conflict:* The timebank bug-fix PR conflicted with a concurrent service
+creation refactor on the development branch. Resolved by coordinating rebase order with the team.
 
 **Additional information:** Maintained the Linux deployment server throughout the milestone, monitored CI/CD pipeline health and acted as the primary code reviewer for back-end PRs to ensure architectural consistency.
 
@@ -395,7 +398,8 @@ This endpoint is called via `API.handshake.review.getUserReviews(id)` in the sha
   - feature/ee/79/mobile-review
   - feature/ee/225/implement-mobile-event-and-forum
   - fix/ee/270/bug-fixes
-  *Notable conflict:* The event page PR conflicted with concurrent mobile event changes on the development branch. Resolved by carefully merging shared utility functions (e.g., `formatEventDate`) that were moved to the shared package during the same sprint.
+
+  *Notable conflict:* The event page PR conflicted with concurrent mobile event changes on the development branch. Resolved by carefully merging shared utility functions (`formatEventDate`) that were moved to the shared package during the same sprint.
 
 **Additional information:** Continued ownership of the Figma UI/UX designs, updating them as feature requirements evolved.
 
