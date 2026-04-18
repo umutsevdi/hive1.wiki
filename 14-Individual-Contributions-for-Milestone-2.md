@@ -343,9 +343,9 @@ This endpoint is called via `API.handshake.review.getUserReviews(id)` in the sha
 
 *Sprint 6*
 
-- [Implement Offer/Request Posting - frontend](https://github.com/umutsevdi/hive1/issues/163)
+- [Implement Offer/Request Posting - frontend](https://github.com/umutsevdi/hive1/issues/163) collaboration with Eylül
 - [Handshake page implementation web](https://github.com/umutsevdi/hive1/issues/167)
-- [Implement Review System - front-end](https://github.com/umutsevdi/hive1/issues/78)
+- [Implement Review System - front-end](https://github.com/umutsevdi/hive1/issues/78) collaboration with Eylül
 - [Event create & event detail page implementation](https://github.com/umutsevdi/hive1/issues/176)
 
 *Sprint 5*
