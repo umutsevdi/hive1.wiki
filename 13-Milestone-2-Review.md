@@ -351,10 +351,10 @@ Feedback from Customer Milestone 1 directly shaped this milestone's priorities:
 - **Event media:** Users should be able to add images to events. → **Partially addressed:** the asset system is in place, dedicated event image galleries are in progress.
 - **Handshake tone:** "Reject" wording is too harsh. → **Addressed:** UI wording updated, the flow now distinguishes between withdrawing a request and declining one.
 
-Feedback from Customer Milestone 2:
+New feedback received at Customer Milestone 2:
 
-!!!! BURASI EKLENECEK!!!
-
+- **Handling sensitive topics:** Out customer raised the question of how the platform would handle serious or sensitive situations This opens a broader design question around content guidelines, moderation, and how Hive1 should respond when users post offers or requests related to health or other sensitive domains.
+- **TimeBank totals on the transactions page:** A customer requested that the transactions page display not only recent transactions but also the total hours received and total hours given, providing users with a clearer picture of their overall contribution to the community.
 ### Evaluation of Deliverables and Impact on Project Plan
 
 - **Deliverables achieved:** All core exchange features (handshake, TimeBank, chat, reviews, badges, events, notifications, asset management, service discovery, user profiles) are implemented and deployed.
@@ -370,4 +370,14 @@ Feedback from Customer Milestone 2:
 | **Testing** | JUnit 5 + Mockito + JaCoCo (backend); Vitest (web); manual (mobile) | Backend coverage improved substantially with 13 service classes covered. Front-end tests cover the two pages. (the weakest area, planned for Sprint 10) |
 | **Build & deploy** | Docker (web, backend), EAS (mobile), GitHub Actions CI | CI runs on every push, Docker images are built and deployed automatically on merge. EAS builds APKs on demand. |
 | **Issue and sprint tracking** | GitHub Projects (sprint labels, issue linking, PR linking) | Sprint labels and parent issue links made planning and progress tracking significantly clearer than in Milestone 1. |
+
+
+## Individual Contributions
+
+| Team member | Contributions in this milestone |
+|-------------|----------------------------------|
+| Umut Sevdi | https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2#umut-can-sevdi |
+| Eylül Erdinç | https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2#eyl%C3%BCl-erdin%C3%A7|
+| Rumeysa Akgün Ileri | https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2#rumeysa-akg%C3%BCn-i%CC%87leri |
+| Selman Es'ad Dogan | https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2#selman-esat-do%C4%9Fan |
 
