@@ -143,7 +143,7 @@ This endpoint is called from the shared `API.service.search()` wrapper (`apps/sh
   - feature/sed/231/review-thanks-message (#265)
   *Notable conflict:* During the mobile review PR, a merge conflict arose in `apps/mobile/package.json` and the shared API types due to concurrent changes in the development branch. Resolved by rebasing onto the latest development branch and aligning the dependency versions.
 
-**Additional information:** Managed the mobile local setup and APK build configuration (EAS), ensuring the team could test on physical devices throughout development. Took part in architecture discussions around the shared API client design adopted across both web and mobile clients.
+**Additional information:** Managed the mobile local setup and APK build configuration (EAS), ensuring the team could test on physical devices throughout development.
 
 ---
 
@@ -281,7 +281,7 @@ The service enforces business rules: a user cannot send a handshake on their own
   - feature/sed/231/review-thanks-message (#265)
   *Notable conflict:* The timebank bug-fix PR conflicted with a concurrent service-creation refactor on the development branch. Resolved by coordinating rebase order with the team to ensure both sets of business-rule changes were applied correctly.
 
-**Additional information:** Maintained the Linux deployment server throughout the milestone, monitored CI/CD pipeline health, and acted as the primary code reviewer for back-end PRs to ensure architectural consistency.
+**Additional information:** Maintained the Linux deployment server throughout the milestone, monitored CI/CD pipeline health and acted as the primary code reviewer for back-end PRs to ensure architectural consistency.
 
 ---
 
@@ -388,7 +388,7 @@ This endpoint is called via `API.handshake.review.getUserReviews(id)` in the sha
   - fix/ee/270/bug-fixes
   *Notable conflict:* The event page PR conflicted with concurrent mobile event changes on the development branch. Resolved by carefully merging shared utility functions (e.g., `formatEventDate`) that were moved to the shared package during the same sprint.
 
-**Additional information:** Maintained the local mobile setup throughout development so that the team could test on physical devices without interruptions. Continued ownership of the Figma UI/UX designs, updating them as feature requirements evolved.
+**Additional information:** Continued ownership of the Figma UI/UX designs, updating them as feature requirements evolved.
 
 ---
 
@@ -402,21 +402,22 @@ This endpoint is called via `API.handshake.review.getUserReviews(id)` in the sha
 
 **API contributions:**
 
-Used the `POST /handshake/review` endpoint to implement the review submission flow. This is a complex endpoint because it requires a completed handshake (state ACCEPTED), validates that the reviewer is a participant in the handshake, records the rating and optional comment and images, then transitions the handshake state to REVIEWED. It also triggers notifications and interacts with the badge system to award reputation badges.
+Developed the `POST /event` endpoint as part of implementing the Event backend (#165). This endpoint creates a community event with a title, description, geolocation (geohash), start/end times, and semantic tags. It validates the request, associates the event with the authenticated creator, and returns the full event object including the auto-assigned owner and an empty participant list. The endpoint also integrates with the tag system to support semantic tag filtering on events. Event questions were added as an extension via a separate sub-feature (#173).
 
 **Example call:**
 
 ```http
-POST /handshake/review
+POST /event
 Authorization: Bearer <token>
 Content-Type: application/json
 
 {
-  "handshakeId": 101,
-  "toId": 7,
-  "rating": 5,
-  "comment": "Excellent service, highly recommended!",
-  "imageUuids": []
+  "title": "Neighbourhood Repair Café",
+  "description": "Bring broken items and fix them together!",
+  "geohash": "sxk9m",
+  "eventStart": "2025-05-10T10:00:00Z",
+  "eventEnd": "2025-05-10T14:00:00Z",
+  "tags": ["Q11523", "Q28877"]
 }
 ```
 
@@ -424,18 +425,26 @@ Content-Type: application/json
 
 ```json
 {
-  "id": 9,
-  "handshakeId": 101,
-  "fromId": 15,
-  "toId": 7,
-  "rating": 5,
-  "comment": "Excellent service, highly recommended!",
-  "imageUrls": [],
-  "createdAt": "2025-04-12T10:30:00Z"
+  "id": 17,
+  "title": "Neighbourhood Repair Café",
+  "description": "Bring broken items and fix them together!",
+  "geohash": "sxk9m",
+  "eventStart": "2025-05-10T10:00:00Z",
+  "eventEnd": "2025-05-10T14:00:00Z",
+  "cancelled": false,
+  "tags": [
+    { "qid": "Q11523", "label": "repair" },
+    { "qid": "Q28877", "label": "community" }
+  ],
+  "ownerId": 5,
+  "participantIds": [],
+  "questions": [],
+  "createdAt": "2025-04-18T09:00:00Z",
+  "updatedAt": "2025-04-18T09:00:00Z"
 }
 ```
 
-This endpoint is invoked via `API.handshake.review.send()` in the shared client, called from both the mobile RateServiceScreen and the web review dialog after a handshake concludes. The thank-you message shown to the user after a successful review submission was implemented as part of issue #231.
+This endpoint is consumed via `API.event.create()` in the shared client and used in the web CreateEventPage and mobile CreateEventScreen. The related `POST /event/{eventId}/attend` and `DELETE /event/{eventId}/attend` endpoints (also implemented by Selman) handle participant join/leave flows.
 
 **Code-related significant issues:**
 
@@ -481,4 +490,4 @@ This endpoint is invoked via `API.handshake.review.send()` in the shared client,
 - Reviewed & Merged Pull Requests:
   - *(No additional PRs reviewed outside those listed above)*
 
-**Additional information:** Wrote initial unit tests for `ForumService` and `UserService` to validate core business logic and improve reliability. The FFI (TypeScript API layer) developed in the first milestone provided the typed contract between front-end and back-end that the entire team relied on throughout Customer Milestone 2.
+**Additional information:** OPIONAL
