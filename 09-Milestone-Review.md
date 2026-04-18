@@ -142,7 +142,7 @@ The plan should be updated to include provider date selection, terminology chang
 
 | Team member | Contributions in this milestone |
 |-------------|----------------------------------|
-| Umut Sevdi | https://github.com/umutsevdi/hive1/wiki/07-Individual-Contributions#umut-can-sevdi |
-| Eylül Erdinç | https://github.com/umutsevdi/hive1/wiki/07-Individual-Contributions#eyl%C3%BCl-erdin%C3%A7|
-| Rumeysa Akgün Ileri | https://github.com/umutsevdi/hive1/wiki/07-Individual-Contributions#rumeysa-akg%C3%BCn-i%CC%87leri |
-| Selman Es'ad Dogan | https://github.com/umutsevdi/hive1/wiki/07-Individual-Contributions#selman-esat-do%C4%9Fan |
+| Umut Sevdi | https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2#umut-can-sevdi |
+| Eylül Erdinç | https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2#eyl%C3%BCl-erdin%C3%A7|
+| Rumeysa Akgün Ileri | https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2#rumeysa-akg%C3%BCn-i%CC%87leri |
+| Selman Es'ad Dogan | https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2#selman-esat-do%C4%9Fan |
