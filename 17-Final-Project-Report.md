@@ -371,27 +371,6 @@ The codebase follows the test plan defined in the [Milestone 2 review](https://g
 
 **Tooling:** JUnit 5 · Mockito · Spring Boot Test · H2 (in-memory) for repository slices · **JaCoCo** for coverage. Coverage excludes `controller/`, `mapper/`, `model/` and `repository/` packages (configured in `pom.xml`) to focus on business logic only.
 
-**Service classes under test (`backend/Hive1/src/test/java/com/hive1/app`):**
-
-| Service area | Test file |
-|---|---|
-| Account | `account/service/UserServiceTest.java` |
-| Analytics | `analytics/UserScoreUtilsTest.java` |
-| Chat | `chat/ChatServiceTest.java` |
-| Events | `events/EventServiceTest.java` |
-| Forum | `forum/service/ForumServiceTest.java` |
-| Notifications | `notification/service/NotificationServiceTest.java` |
-| Reporting | `reporting/ReportServiceTest.java` |
-| Services / Badge | `services/badge/service/BadgeServiceTest.java` |
-| Services / Handshake (state machine) | `services/handshake/HandshakeServiceTest.java`, `HandshakeTaskExecutorTest.java`, `model/HandshakeStateTest.java` |
-| Services / Review | `services/review/service/ReviewServiceTest.java` |
-| Services / Recommendation | `services/service/service/RecommendationServiceTest.java` |
-| Services / Search | `services/service/service/SearchServiceTest.java` |
-| Services / Core | `services/service/service/ServiceServiceTest.java` |
-| Tags | `tag/TagServiceTest.java` |
-| TimeBank | `timebank/service/TimebankServiceTest.java` |
-| Warnings | `warning/WarningServiceTest.java` |
-
 **How to reproduce locally:**
 ```bash
 cd backend/Hive1
@@ -400,7 +379,7 @@ cd backend/Hive1
 #   backend/Hive1/target/site/jacoco/index.html
 ```
 
-**CI integration.** 
+**CI integration**
 
 Every PR against `development` or `master` triggers [`.github/workflows/tests.yml`](https://github.com/umutsevdi/hive1/blob/master/.github/workflows/tests.yml), which:
 1. Sets up JDK 21 and Maven cache.
@@ -409,39 +388,172 @@ Every PR against `development` or `master` triggers [`.github/workflows/tests.ym
 4. Parses `target/site/jacoco/jacoco.xml` and **posts a per-package coverage table as a PR comment**.
 5. Publishes the JaCoCo HTML report and the Surefire `*.txt` results as workflow artifacts.
 
-Latest measured coverage on the `customer-final` branch (from the JaCoCo report posted by CI):
+**Backend Test Results:** 
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3caec006-5d3d-4d8e-85e3-cdba5a7fcb9a" />
 
 ### 12.2 Frontend & Shared Unit Tests
 
-**Web (`apps/web`):** Vitest + React Testing Library, with **V8 coverage** wired into `yarn test` (which also invokes `node test/scripts/generate-test-report.mjs`). The directory `apps/web/src/features/*` is the primary target; current coverage is concentrated on:
+### Web Test Run Summary
 
-- `CommonsPage` – forum browse / create.
-- `HandshakesPage` – handshake list and state transitions.
+Command: `yarn workspace @hive1/web test`
 
-**Shared (`apps/shared`):** Vitest covering platform-independent logic:
-- Geohash encode/decode and proximity radius math.
-- Date formatting / range comparison helpers.
-- Handshake state transition helpers (mirror of the backend state machine).
+| Metric | Result |
+|---|---:|
+| Test runner | Vitest v4.0.18 |
+| Coverage provider | v8 |
+| Workspace | `@hive1/web` |
+| Test files | 13 |
+| Passed test files | 11 |
+| Failed test files | 2 |
+| Total tests | 32 |
+| Passed tests | 30 |
+| Failed tests | 2 |
 
-**End-to-end (`apps/web`):** Playwright is configured (`playwright.config.ts`, `test/` directory and `test-results/` output) and exposes scripts:
-- `yarn test:ui` — headless run with HTML report.
-- `yarn test:ui:headed`, `:debug`, `:browser` — interactive variants.
-- `yarn test:all` — runs Vitest + Playwright and emits a combined report.
+### Test Suites
 
-**How to reproduce:**
-```bash
-cd apps
-yarn install
-yarn workspace @hive1/shared build
-yarn workspace @hive1/shared test               # shared unit tests
-yarn workspace @hive1/web test                  # vitest + coverage
-yarn workspace @hive1/web test:ui               # playwright (headless)
-```
+| Status | Test file | Tests | Failed | Duration |
+|---|---|---:|---:|---:|
+| ✅ Passed | `CreateThreadDialog.test.tsx` | 2 | 0 | 449ms |
+| ✅ Passed | `LoginPage.test.tsx` | 2 | 0 | 385ms |
+| ✅ Passed | `ReviewPage.test.tsx` | 2 | 0 | 470ms |
+| ✅ Passed | `EventsPage.test.tsx` | 2 | 0 | 448ms |
+| ✅ Passed | `RegisterPage.test.tsx` | 2 | 0 | 597ms |
+| ✅ Passed | `CreateServicePage.test.tsx` | 2 | 0 | 1227ms |
+| ❌ Failed | `HomePage.test.tsx` | 2 | 1 | 1507ms |
+| ✅ Passed | `CreateEventPage.test.tsx` | 2 | 0 | 884ms |
+| ❌ Failed | `ServiceDetailPage.test.tsx` | 2 | 1 | 445ms |
+| ✅ Passed | `EventDetailPage.test.tsx` | 3 | 0 | 853ms |
+| ✅ Passed | `ProfilePage.test.tsx` | 1 | 0 | 355ms |
+| ✅ Passed | `CommonsPage.test.tsx` | 2 | 0 | 464ms |
+| ✅ Passed | `HandshakesPage.test.tsx` | 8 | 0 | 1323ms |
 
-**Coverage caveat**
+## Failed Tests
 
- As documented in the M2 review and tracked in **[issue #298](https://github.com/umutsevdi/hive1/issues/298)**, frontend test coverage is the weakest leg of the test pyramid. It improved during Sprints 9–10 (Playwright suites added for the auth, handshake and admin flows) but remains lower than the backend. Mobile tests remain manual.
+| Test file | Failed test | Duration |
+|---|---|---:|
+| `HomePage.test.tsx` | `hits search and prints at least one card title` | 1327ms |
+| `ServiceDetailPage.test.tsx` | `renders title + blurb from the payload` | 153ms |
+
+## Slowest Test Files
+
+| Rank | Test file | Duration |
+|---:|---|---:|
+| 1 | `HomePage.test.tsx` | 1507ms |
+| 2 | `HandshakesPage.test.tsx` | 1323ms |
+| 3 | `CreateServicePage.test.tsx` | 1227ms |
+| 4 | `CreateEventPage.test.tsx` | 884ms |
+| 5 | `EventDetailPage.test.tsx` | 853ms |
+
+### Utils Test Summary
+
+Command: `yarn workspace @hive1/shared test`
+
+| Metric | Result |
+|---|---:|
+| Test file | `src/utils.test.ts` |
+| Test files | 1 passed / 1 total |
+| Tests | 10 passed / 10 total |
+| Test duration | 4ms |
+| Total duration | 409ms |
+| Start time | 14:30:37 |
+
+
+## Frontend / UI tests (Playwright)
+
+Command: `yarn workspace @hive1/web test:ui`
+
+### Summary
+
+- **Passed:** 21 ✅
+- **Failed:** 0 ❌
+- **Skipped:** 0 ⏭️
+- **Flaky:** 0
+- **Duration:** 33.7 s
+
+### UI tests by file
+
+#### AdminDashboard.test.tsx
+
+- ✅ `Admin dashboard loads and all tabs list mocked data` (3386 ms)
+
+#### EventCreateFlow.test.tsx
+
+- ✅ `Create an event via Add Event button and return to list and check if the event is created` (4263 ms)
+
+#### EventDetailAttendance.test.tsx
+
+- ✅ `Joining an event increases attendee count, leave decreases it` (2151 ms)
+
+#### EventDetailQuestion.test.tsx
+
+- ✅ `Post a question and see it listed` (1828 ms)
+
+#### EventPage.test.tsx
+
+- ✅ `Events page renders community events list and Add Event button` (1674 ms)
+
+#### CreateForum.test.tsx
+
+- ✅ `Thread + post a reply (question) and see it in the thread` (2289 ms)
+
+#### ForumPage.test.tsx
+
+- ✅ `Forums page (The Commons) displays thread actions` (1616 ms)
+
+#### HandshakeFlows.test.tsx
+
+- ✅ `Handshakes: single scenario covers accept, date, reject, confirm, withdraw and completed` (3616 ms)
+
+#### ReviewFlow.test.tsx
+
+- ✅ `Review flow: both provider and seeker review, then handshake becomes REVIEWED` (11517 ms)
+
+#### StartHandshake.test.tsx
+
+- ✅ `Home: open a listed service and start a handshake` (4610 ms)
+
+#### CreateServiceValidation.test.tsx
+
+- ✅ `Create Service: Create Offer stays disabled until schedule + all required fields` (2463 ms)
+
+#### HomePage.test.tsx
+
+- ✅ `Home page lists services in the grid and sidebar` (1845 ms)
+
+#### HomePageCreateService.test.tsx
+
+- ✅ `Home: Add Service creates an offer and the new card appears on Discover` (4054 ms)
+
+#### LoginPage.test.tsx
+
+- ✅ `Login page displays the sign-in form` (1737 ms)
+
+#### OtherUserView.test.tsx
+
+- ✅ `Other user profile shows profile content but hides edit profile button` (2037 ms)
+
+#### ProfileView.test.tsx
+
+- ✅ `Profile view shows badges, bio, edit dialog, reviews and services` (2361 ms)
+
+#### EventQuestions.test.tsx
+
+- ✅ `User posts a question on event detail` (1914 ms)
+
+#### ForumQuestions.test.tsx
+
+- ✅ `User posts a reply question in thread` (2017 ms)
+
+#### ServiceQuestions.test.tsx
+
+- ✅ `User posts a question on service detail` (2091 ms)
+
+#### RegisterPage.test.tsx
+
+- ✅ `Register flow creates account, signs in, and lands on home` (2196 ms)
+- ✅ `Register shows error for invalid email input` (2035 ms)
+
 
 ---
 
