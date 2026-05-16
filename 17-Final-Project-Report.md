@@ -272,7 +272,7 @@ Full mobile and web mockup catalog (Figma) is documented at **[11-UI-Scenario-&-
 | FR-N1 | Short preference-identification screen during onboarding | High | Completed |
 | FR-N2 | Onboarding creates perception of value immediately after registration | High | Completed |
 | FR-N3 | New users promoted within the community through visibility features | Medium | Completed |
-| FR-N4 | Popular/trending services highlighted during first login | Medium | In progress |
+| FR-N4 | Popular/trending services highlighted during first login | Medium | Partially Implemented|
 
 **O. Recommendation Module**
 
