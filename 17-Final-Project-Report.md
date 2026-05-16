@@ -43,6 +43,7 @@
     - 12.1 [Backend Unit Tests & Coverage](#121-backend-unit-tests--coverage)
     - 12.2 [Frontend & Shared Unit Tests](#122-frontend--shared-unit-tests)
     - 12.3 [Manual Testing Evidence](#123-manual-testing-evidence)
+13. [Implementation Notes & Known Limitations](#13-known-limitations) 
 
 ---
 
@@ -692,6 +693,31 @@ Command: `yarn workspace @hive1/web test:ui`
 - ✅ `Register flow creates account, signs in, and lands on home` (2196 ms)
 - ✅ `Register shows error for invalid email input` (2035 ms)
 
+
+## 13. Known Limitations
+
+### Semantic Tag Coverage
+
+The semantic tag system is backed by a **local mirror of Wikidata**, populated at application boot rather than queried live per request. The pipeline has three pieces:
+
+1. **Hard-coded root categories.** On boot, `CreateWikidataEntries` feeds `TagService.saveWikidataMirror(...)` a hard-coded list of **24 root Wikidata QIDs** representing the **broad ** domains we expect users to use (`Q21198` *computer science*, `Q735` *art*, etc.)
+2. **Parametric fetch per root.** For each root QID (broad category), `WikidataClient.getEntitiesInCategory` calls the Wikidata MediaWiki API with the filter `haswbstatement:P279=<root>|P31=<root>` (subclass-of OR instance-of), then resolves labels and descriptions via `wbgetentities`. The response is capped by the **parametric limit `hive.wikidata.limit`** (default `100`, configured in `application-base.yaml`). List articles, Wikimedia categories, templates and labels containing a year are filtered out before persistence.
+3. **One-shot seed + cached lookups.** `saveWikidataMirror` short-circuits if `tagRepository.count() > 0`, so the network fetch only happens on a cold database. At runtime, tag autocomplete, recommendation matching, and search filters all read from the local mirror through `TagService.search` / `TagService.getEntityById`, with Spring `@Cacheable` on the hot paths.
+
+**Known limitation - narrow tag pool.** The 24 hard-coded root categories turned out to be a smaller seed than the user-facing variety of interests we wanted to support. As a result, the available tag pool is bounded and a few niche interests cannot be tagged with their most precise Wikidata QID. Users currently fall back to the closest available parent label. We believe that the semantic logic itself is sound: every persisted tag is a valid Wikidata entity, parent-child relationships (`parentId`) are preserved, and search/recommendation behave consistently across the mirror. Broadening coverage is a configuration change rather than an architectural one. However, we could not add more categories before the deadline
+
+### Reviewing a Service With Multiple Takers
+
+**Symptom.** When a service has had more than one completed handshake (multiple seekers have taken the same Offer), the **second taker's** attempt to submit a review via `POST /api/handshake/review` fails with HTTP 500.
+
+**Root cause.** `HandshakeRepository.findByServiceAndUser` (lines 32–38) is declared to return `Optional<HandshakeEntity>`, but its JPQL filter is:
+
+```jpql
+WHERE h.service.id = :serviceId
+  AND (h.sender.id = :userId OR h.owner.id = :userId)
+```
+
+**Status.** Known bug, not fixed before the deadline. The single-taker review path is unaffected; only services with two or more completed handshakes for the same provider trigger the failure.
 
 ---
 
