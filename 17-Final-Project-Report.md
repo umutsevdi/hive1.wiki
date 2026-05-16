@@ -142,8 +142,148 @@ Full mobile and web mockup catalog (Figma) is documented at **[11-UI-Scenario-&-
 
 ## 8. Requirement Completion Status
 
-Status as of the **final release**, building on the [Milestone 2 status table](https://github.com/umutsevdi/hive1/wiki/13-Milestone-2-Review#requirements) plus Sprint 9–10 work (admin panel, recommendation engine, reporting, warnings, etc.).
-BURASI DEĞİŞECEK
+**A. Community Scope & Roles**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-A1 | System owner can assign/revoke admin privileges | High | Completed |
+| FR-A2 | Visitors must authenticate to participate | High | Completed |
+
+**B. User Registration, Identity & Account Lifecycle**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-B1 | Register with a valid email address and password | High | Completed |
+| FR-B2 | Identity verification via email during sign-up | High | Not implemented |
+| FR-B3 | Users can deactivate their accounts | Low | Completed |
+
+**C. Profiles & User Dashboard**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-C1 | Profile page: full name, photo, bio, interests (tags), location | High | Completed |
+| FR-C2 | Users can edit profile: name, bio, location, tags | High | Completed |
+| FR-C3 | View other users' profiles with ratings and badges | Medium | Completed |
+| FR-C4 | Display TimeBank balance on profile/dashboard | High | Completed |
+| FR-C5 | User notification center with recent changes and actions | Medium | Completed |
+
+**D. Offers / Requests Posting & Management**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-D1 | Create posts as Offer or Request | High | Completed |
+| FR-D2 | Edit and delete only own Offers/Requests | High | Completed |
+| FR-D3 | Posts include title, description, type, location, participants, duration, availability, tags | High | Completed |
+| FR-D4 | Automatically archive expired Offers/Requests | Medium | Completed |
+| FR-D5 | Individual post pages with full details, participants, and Q&A | High | Completed |
+
+**E. Semantic Tagging**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-E1 | At least one semantic tag required when creating Offer/Request | High | Completed |
+| FR-E2 | Tags shown as filterable elements in search and on the Service Map | High | Completed |
+| FR-E3 | Tag selection via an external semantic source (Wikidata) | Medium | Completed |
+
+**F. Search, Filter, Sort & Discovery**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-F1 | Home page displays active Offers/Requests | High | Completed |
+| FR-F2 | Search/filter/sort by tags, location, distance, type, date, text | High | Completed |
+| FR-F3 | Search results show title, image, type, location, tags | Medium | Completed |
+
+**G. Interactive Service Map**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-G1 | Display Offers/Requests on interactive map by approximate location | High | Completed |
+| FR-G2 | Map supports clustering of posts for readability | Medium | Not implemented |
+
+**H. Participation Requests, Handshake & Exchange Lifecycle**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-H1 | Seekers can initiate handshakes with a Provider for a specific Offer | High | Completed |
+| FR-H2 | Providers can accept or decline incoming participation requests | High | Completed |
+| FR-H3 | Mutual accept creates a confirmed handshake linking Offer and Seeker | High | Completed |
+| FR-H4 | Negotiation mechanism: time-boxed date proposal by either party | Medium | Completed |
+
+**I. Messaging & Notifications**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-I1 | Public async threads under Offers/Requests and private DMs between matched users | High | Completed |
+| FR-I2 | Public Q&A per service; OP can answer questions | High | Completed |
+| FR-I3 | Private negotiation chat after handshake is established | High | Completed |
+| FR-I4 | Notifications for new messages | Medium | Completed |
+| FR-I5 | Users can report messages; admins can remove violating content | High | Completed |
+| FR-I6 | Notifications when an opened forum thread receives a reply | Medium | Completed |
+| FR-I7 | Notifications when a participated forum thread receives a reply | Medium | Completed |
+| FR-I8 | Notifications upon completion of attended Offers/Requests | Medium | Completed |
+
+**J. TimeBank Rules, Balance Limits & Transactions**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-J1 | Newly registered users receive 3 initial TimeBank hours | High | Completed |
+| FR-J2 | Completed exchanges recorded in hours; agreed duration stored per exchange | High | Completed |
+| FR-J3 | Transactions processed in whole-hour units only | High | Completed |
+| FR-J4 | On service acceptance, hours reserved/frozen as "Pending Credit" | High | Completed |
+| FR-J5 | On mutual confirmation, hours deducted from Seeker and added to Provider | High | Completed |
+| FR-J6 | Users with zero available balance cannot make new requests | Medium | Completed |
+| FR-J7 | Users with over 10 hours stored cannot create new Offers | Medium | Completed |
+| FR-J8 | Transaction history displayed on user profile | High | Completed |
+| FR-J9 | Admins can view global TimeBank transactions | Low | Completed |
+
+**K. Completion Confirmation, Ratings, Reviews, Reputation & Badges**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-K1 | Both parties confirm completion after agreed date; triggers TimeBank transfer | High | Completed |
+| FR-K2 | After completion, both parties rate, review, and leave comments | High | Completed |
+| FR-K3 | Review scale supports delivery outcomes (Not Delivered / Delivered) | High | Completed |
+| FR-K4 | Ratings/reviews stored and displayed publicly on user profiles | Medium | Completed |
+| FR-K5 | Badges awarded for milestones (newcomer, 10 exchanges, community helper) | Medium | Completed |
+| FR-K6 | Users can filter Offers/Requests by badge category | Medium | Not implemented |
+
+**L. Reporting, Moderation & Admin Panel**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-L1 | Users can report inappropriate content or behavior | High | Completed |
+| FR-L2 | Reports logged with resolution status for audit | Medium | Completed |
+| FR-L3 | Admin Panel: user statistics, active Offers/Requests, moderation threads | High | Completed |
+| FR-L4 | Admins can issue warnings, suspend accounts, remove content | High | Completed |
+| FR-L5 | Users must digitally acknowledge system warnings about community guidelines | Medium | Not implemented |
+
+**M. Community Forum "The Commons"**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-M1 | Dedicated community forum for general discussion | High | Completed |
+| FR-M2 | Create threads with title, description, tags; post comments and replies | Medium | Completed |
+| FR-M3 | Admins can remove posts and close threads | High | Completed |
+
+**N. Onboarding Module**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-N1 | Short preference-identification screen during onboarding | High | Completed |
+| FR-N2 | Onboarding creates perception of value immediately after registration | High | Completed |
+| FR-N3 | New users promoted within the community through visibility features | Medium | Completed |
+| FR-N4 | Popular/trending services highlighted during first login | Medium | In progress |
+
+**O. Recommendation Module**
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-O1 | Personalized service recommendations based on user preferences and behavior | High | Completed |
+| FR-O2 | Use badges, location, and tags from TimeBank transactions in recommendation score | Medium | Completed |
+| FR-O3 | Semantic similarity-based recommendations using tags and contextual matching | Medium | Completed |
+| FR-O4 | Display popular tags during first login to guide new users | Medium | Not implemented |
+| FR-O5 | Geolocation-based filtering | Medium | Completed |
+
 
 
 
@@ -307,7 +447,7 @@ Production APKs were produced via **Expo EAS** using the configuration in `apps/
 1. As a Seeker, open a service and tap **Request to Join / Send Handshake**.
 2. **Propose a date** (or skip if the service has a non-negotiable date).
 3. The Provider receives a notification and can **accept** or **counter-propose** a date.
-4. Either side can keep proposing until both agree — at which point the handshake is **CONFIRMED**, the Seeker’s hours are **frozen**, and a private chat opens.
+4. Either side can keep proposing until both agree, at which point the handshake is **CONFIRMED**, the Seeker’s hours are **frozen**, and a private chat opens.
 5. After the agreed date passes, both parties press **Confirm Completion**. On mutual confirmation, the frozen hours are transferred from Seeker to Provider.
 6. Each party can then leave a **review** (1–5 stars for 3 categories, comment, optional photos).
 
