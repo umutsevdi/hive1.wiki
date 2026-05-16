@@ -83,6 +83,78 @@
 
 **Member:** Umut Can Sevdi
 
+**Responsibilities:** Back-end, CI/CD, Front-end, Mobile
+
+**Main contributions:** Contributed to front-end development, back-end development, mobile development and architecture decisions. Maintained
+server and GitHub pipelines.
+
+**Code-related significant issues:**
+
+*Sprint 10 (Apr 20 – Apr 26)*
+- [#266 — fix: Reversed Timebank check](https://github.com/umutsevdi/hive1/issues/266)
+- [#312 — Move badge storage to back-end](https://github.com/umutsevdi/hive1/issues/312)
+- [#313 — Implement badges for mobile](https://github.com/umutsevdi/hive1/issues/313)
+
+*Sprint 11 (Apr 27 – May 03)*
+- [#13 — Implement Administration Features](https://github.com/umutsevdi/hive1/issues/13)
+- [#59 — Add relational semantic tag search](https://github.com/umutsevdi/hive1/issues/59)
+- [#303 — Mobile camera button fix](https://github.com/umutsevdi/hive1/issues/303)
+- [#314 — Performance improvements in search](https://github.com/umutsevdi/hive1/issues/314)
+- [#340 — BUG: Reviews should display user images on web version- Similar to mobile.](https://github.com/umutsevdi/hive1/issues/340)
+- [#343 — Add Event Questions - Front-end](	https://github.com/umutsevdi/hive1/issues/343)
+- [#352 — Administration back-end](	https://github.com/umutsevdi/hive1/issues/352)
+- [#353 — Replace adminstration Mock data](	https://github.com/umutsevdi/hive1/issues/353)
+
+*Sprint 12 — Milestone 3 (May 04 – May 10)*
+— [#360 - Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
+— [#10 - Implement Semantic Tagging Support](https://github.com/umutsevdi/hive1/issues/10)
+— [#297 - Implement Reccomendation Algorithm Backend](https://github.com/umutsevdi/hive1/issues/297)
+— [#319 - Implement video support](https://github.com/umutsevdi/hive1/issues/319)
+— [#363 - Web home Page Redesign](https://github.com/umutsevdi/hive1/issues/363)
+
+*No Sprint (closed during the final milestone, unsprinted)*
+- [#214 — Implement Badge - front—end](https://github.com/umutsevdi/hive1/issues/214)
+- [#215 — Implement Badge - mobile](https://github.com/umutsevdi/hive1/issues/215)
+- [#286 — Replace mock data badge in mobile](https://github.com/umutsevdi/hive1/issues/286)
+- [#322 — Implement badge for - back—end + frontend](https://github.com/umutsevdi/hive1/issues/322)
+- [#388 — Search breaks when new service is added](https://github.com/umutsevdi/hive1/issues/388)
+- [#389 — Suspended Account Issues](https://github.com/umutsevdi/hive1/issues/389)
+- [#393 — User register null service calculation error](https://github.com/umutsevdi/hive1/issues/393)
+- [#395 — Recommendation Reason UI](https://github.com/umutsevdi/hive1/issues/395)
+- [#410 — Wikidata Limit Issue](https://github.com/umutsevdi/hive1/issues/410)
+
+**Management-related significant issues:**
+
+- Coordinated the final-presentation dataset together with the rest of the team: [Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
+- Maintenance of the live server.
+- Maintained GitHub Project Board.
+- Maintained GitHub pipelines.
+
+**Reviewed & Merged & Closed Pull Requests**
+
+- [#408 — fix: persist photos on event create and edit](https://github.com/umutsevdi/hive1/pull/408)
+- [#405 — fix: evict getServicesAndUserScores cache on service delete](https://github.com/umutsevdi/hive1/pull/405)
+- [#400 — fix: prevent keyboard from covering inputs on detail screens and filt…](https://github.com/umutsevdi/hive1/pull/400)
+- [#399 — feat: send user geohash to feed API for location based recommendations](https://github.com/umutsevdi/hive1/pull/399)
+- [#396 — Fix/ee/387/style issues](https://github.com/umutsevdi/hive1/pull/396)
+- [#390 — Feature/ee/383/create map endpoint](https://github.com/umutsevdi/hive1/pull/390)
+- [#382 — Feature/ee/359/implement reporting module](https://github.com/umutsevdi/hive1/pull/382)
+- [#376 — Feature/ee/374/add message notifications](https://github.com/umutsevdi/hive1/pull/376)
+- [#375 — Fix/ee/373/style event issue fixes](https://github.com/umutsevdi/hive1/pull/375)
+- [#372 — Feature/ee/335/on boarding flow mobile](https://github.com/umutsevdi/hive1/pull/372)
+- [#371 — Feature/ee/306/map range selector](https://github.com/umutsevdi/hive1/pull/371)
+- [#368 — Feature/ee/179/add pagination to major endpoints](https://github.com/umutsevdi/hive1/pull/368)
+- [#366 — Feature/ra/334/onboarding flow enhancement requirement](https://github.com/umutsevdi/hive1/pull/366)
+- [#358 — Feature/ee/350/add event questions mobile](https://github.com/umutsevdi/hive1/pull/358)
+- [#356 — Event Comments backend + web + mobile enhancement requirement](https://github.com/umutsevdi/hive1/pull/356)
+- [#351 — fix: evict cache and notify clients after transaction commit](https://github.com/umutsevdi/hive1/pull/351)
+- [#347 — Fix/ee/302/mobile review issues](https://github.com/umutsevdi/hive1/pull/347)
+- [#346 — Fix/sed/308/question notifs](https://github.com/umutsevdi/hive1/pull/346)
+- [#342 — service list view with description](https://github.com/umutsevdi/hive1/pull/342)
+- [#338 — Feat/ee/107/mobile guides](https://github.com/umutsevdi/hive1/pull/338)
+- [#327 — Fix/ee/229/handshake state error](https://github.com/umutsevdi/hive1/pull/327)
+- [#324 — guide pages implemented for web app](https://github.com/umutsevdi/hive1/pull/324)
+
 ## [Rumeysa Akgün İleri](https://github.com/rumeysaai)
 
 **Member:** Rumeysa Akgün İleri
