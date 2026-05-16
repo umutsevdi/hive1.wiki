@@ -209,7 +209,7 @@ server and GitHub pipelines.
 
 **Responsibilities:** Back-end, Front-end, Mobile
 
-**Main contributions:** Contributed to front-end development, back-end development, mobile development.
+**Main contributions:** Contributed to front-end development, back-end development, mobile development and reported various bugs.
 
 **Code-related significant issues:**
 
