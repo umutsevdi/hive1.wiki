@@ -98,7 +98,7 @@
 
 *Sprint 11 (Apr 27 – May 03)*
 
-- [Web service list should display description's first sentence] (https://github.com/umutsevdi/hive1/issues/305)
+- [Web service list should display description's first sentence](https://github.com/umutsevdi/hive1/issues/305)
 - [Implement review listing on service detail page - web](https://github.com/umutsevdi/hive1/issues/307)
 - [Admin dashboard design](https://github.com/umutsevdi/hive1/issues/321)
 - [Admin dashboard implementation with mock data](https://github.com/umutsevdi/hive1/issues/332)
