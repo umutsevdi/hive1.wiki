@@ -18,4 +18,8 @@ Web and mobile interfaces were organized separately under the `/web` and `/mobil
 
 [Review Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/ReviewPage.tsx)
 
+[Onboarding Feature](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/features/onboarding/OnboardingFlow.tsx)
+
+[Guide Flow Feature](https://github.com/umutsevdi/hive1/tree/master/apps/web/src/components/GuideFlow)
+
 ## User Interface Design (Mobile)
