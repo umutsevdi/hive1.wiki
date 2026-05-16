@@ -95,7 +95,7 @@
 ## 3. Demo Video
 
 - **Final Demo Video**
-  - YouTube (unlisted): *eklenecek*
+  - YouTube (unlisted): *TO-DO*
 
 ---
 
@@ -183,7 +183,7 @@ Full mobile and web mockup catalog (Figma) is documented at **[11-UI-Scenario-&-
 |----|-------------|----------|--------|
 | FR-E1 | At least one semantic tag required when creating Offer/Request | High | Completed |
 | FR-E2 | Tags shown as filterable elements in search and on the Service Map | High | Completed |
-| FR-E3 | Tag selection via an external semantic source (Wikidata) | Medium | Completed |
+| FR-E3 | Tag selection via an external semantic source (Wikidata) | Medium | Partially Implemented|
 
 **F. Search, Filter, Sort & Discovery**
 
@@ -283,8 +283,6 @@ Full mobile and web mockup catalog (Figma) is documented at **[11-UI-Scenario-&-
 | FR-O3 | Semantic similarity-based recommendations using tags and contextual matching | Medium | Completed |
 | FR-O4 | Display popular tags during first login to guide new users | Medium | Not implemented |
 | FR-O5 | Geolocation-based filtering | Medium | Completed |
-
-
 
 
 ---
