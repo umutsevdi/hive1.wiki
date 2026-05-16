@@ -86,7 +86,7 @@
 ## [Rumeysa Akgün İleri](https://github.com/rumeysaai)
 
 **Member:** Rumeysa Akgün İleri
-**Responsibilities:** Front-end
+**Responsibilities:** Front-end, UI Decisions
 
 **Main contributions:** Contributed to front-end development, mobile development (until milestone 1) and architecture decisions.
 
