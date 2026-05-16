@@ -61,15 +61,19 @@
 | 8 | Milestone 2 Review | Completed | [Wiki – 13-Milestone-2-Review](https://github.com/umutsevdi/hive1/wiki/13-Milestone-2-Review) |
 | 9 | Individual Contributions (M1) | Completed | [Wiki – 07-Individual-Contributions](https://github.com/umutsevdi/hive1/wiki/07-Individual-Contributions) |
 | 10 | Individual Contributions (M2) | Completed | [Wiki – 14-Individual-Contributions-for-Milestone-2](https://github.com/umutsevdi/hive1/wiki/14-Individual-Contributions-for-Milestone-2) |
-| 11 | Pre-release v0.1 (Customer Milestone 1) | Completed | [Release: customer-milestone-1](https://github.com/umutsevdi/hive1/releases/tag/customer-milestone-1) |
-| 12 | Pre-release v0.2-alpha (Customer Milestone 2) | Completed | [Release: customer-milestone-2](https://github.com/umutsevdi/hive1/releases/tag/customer-milestone-2) |
-| 13 | Final Release | Completed | [Release: v0.9](https://github.com/umutsevdi/hive1/releases/tag/v0.9), deployed at https://hive1.umutsevdi.com |
-| 14 | Source Code (monorepo: web, mobile, shared, backend) | Completed | https://github.com/umutsevdi/hive1 |
-| 15 | API Documentation (OpenAPI / Swagger) | Completed | `/docs/swagger-ui.html` on the running backend |
-| 16 | Deployed Web Application | Completed | https://hive1.umutsevdi.com |
-| 17 | Android Mobile Application (Expo / EAS APK) | Completed | EAS build, Final APK Located in: [Release: v0.9](https://github.com/umutsevdi/hive1/releases/tag/v0.9) |
-| 18 | Demo Video | Completed | See [Section 3](#3-demo-video) |
-| 19 | Final Project Report (this document) | Completed | [`Final Project Report`](https://github.com/umutsevdi/hive1/wiki/17-Final-Project-Report) |
+| 11 | Individual Contributions (Final) | Completed | [Wiki – Final Individual Contributions](https://github.com/umutsevdi/hive1/wiki/20-Final-Individual-Contributions) |
+| 12 | Pre-release v0.1 (Customer Milestone 1) | Completed | [Release: customer-milestone-1](https://github.com/umutsevdi/hive1/releases/tag/customer-milestone-1) |
+| 13 | Pre-release v0.2-alpha (Customer Milestone 2) | Completed | [Release: customer-milestone-2](https://github.com/umutsevdi/hive1/releases/tag/customer-milestone-2) |
+| 14 | Final Release | Completed | [Release: v0.9](https://github.com/umutsevdi/hive1/releases/tag/v0.9), deployed at https://hive1.umutsevdi.com |
+| 15 | Source Code (monorepo: web, mobile, shared, backend) | Completed | https://github.com/umutsevdi/hive1 |
+| 16 | API Documentation (OpenAPI / Swagger) | Completed | `/docs/swagger-ui.html` on the running backend |
+| 17 | Deployed Web Application | Completed | https://hive1.umutsevdi.com |
+| 18 | Android Mobile Application (Expo / EAS APK) | Completed | EAS build, Final APK Located in: [Release: v0.9](https://github.com/umutsevdi/hive1/releases/tag/v0.9) |
+| 19 | Demo Video | Completed | See [Section 3](#3-demo-video) |
+| 20 | Final Project Report (this document) | Completed | [`Final Project Report`](https://github.com/umutsevdi/hive1/wiki/17-Final-Project-Report) |
+| 21 | AI Usage Disclosure | Completed | [`AI Usage Disclosure`](https://github.com/umutsevdi/hive1/wiki/19-AI-Usage-Disclosure) |
+| 21 | API Endpoints and Documentation | Completed | [`API Endpoints and Documentation`](https://github.com/umutsevdi/hive1/wiki/18-API-Endpoints-and-Documentation) |
+| 21 | User Interface ‐ User Experience | Completed | [`User Interface ‐ User Experience`](https://github.com/umutsevdi/hive1/wiki/21-User-Interface-%E2%80%90-User-Experience) |
 
 ---
 
