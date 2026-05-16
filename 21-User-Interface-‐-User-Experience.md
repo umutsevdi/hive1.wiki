@@ -23,3 +23,11 @@ Web and mobile interfaces were organized separately under the `/web` and `/mobil
 [Guide Flow Feature](https://github.com/umutsevdi/hive1/tree/master/apps/web/src/components/GuideFlow)
 
 ## User Interface Design (Mobile)
+
+[Home Screen](https://github.com/umutsevdi/hive1/blob/master/apps/mobile/src/screens/HomeScreen.tsx)
+
+[Map Screen](https://github.com/umutsevdi/hive1/blob/master/apps/mobile/src/screens/MapScreen.tsx)
+
+[Community Screen (Forum/Event)](https://github.com/umutsevdi/hive1/blob/master/apps/mobile/src/screens/CommunityScreen.tsx)
+
+
