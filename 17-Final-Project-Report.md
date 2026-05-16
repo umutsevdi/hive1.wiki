@@ -72,7 +72,7 @@
 | 19 | Demo Video | Completed | See [Section 3](#3-demo-video) |
 | 20 | Final Project Report (this document) | Completed | [`Final Project Report`](https://github.com/umutsevdi/hive1/wiki/17-Final-Project-Report) |
 | 21 | AI Usage Disclosure | Completed | [`AI Usage Disclosure`](https://github.com/umutsevdi/hive1/wiki/19-AI-Usage-Disclosure) |
-| 21 | API Endpoints and Documentation | Completed | [`API Endpoints and Documentation`](https://github.com/umutsevdi/hive1/wiki/18-API-Endpoints-and-Documentation) |
+| 21 | API Endpoints and Documentation Report| Completed | [`API Endpoints and Documentation`](https://github.com/umutsevdi/hive1/wiki/18-API-Endpoints-and-Documentation) |
 | 21 | User Interface ‐ User Experience | Completed | [`User Interface ‐ User Experience`](https://github.com/umutsevdi/hive1/wiki/21-User-Interface-%E2%80%90-User-Experience) |
 
 ---
