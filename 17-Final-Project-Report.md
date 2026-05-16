@@ -105,10 +105,9 @@ Use any of the following demo accounts at https://hive1.umutsevdi.com (or in the
 
 | Role | Email | Nickname | Password | Notes |
 |------|-------|----------|----------|-------|
-| Community member | `community@hive1.test` | `community` | `Hive1Demo!` | Active on The Commons forum |
-| Admin / Moderator | `admin@hive1.test` | `admin` | `Hive1Demo!` | Access to the Admin Panel |
+| Community member | `suzan@hive.local` | `suzan` | `hive1suzan` | Active on The Commons forum |
+| Admin / Moderator | `root@hive1.test` | `root` | `hive1rootuser` | Access to the Admin Panel |
 
-> TO-DO: Değişecek.
 
 ---
 
