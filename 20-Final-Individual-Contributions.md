@@ -234,4 +234,7 @@ server and GitHub pipelines.
 
 1. [#379 - e2e test fix](https://github.com/umutsevdi/hive1/pull/379) by rumeysaai
 2. [#377 — Testing/ra/311/UI tests](https://github.com/umutsevdi/hive1/pull/377) by rumeysaai
+3. [#328 - feat: handshake status updates in real time via STOMP](https://github.com/umutsevdi/hive1/pull/328) by eylul-commits
+4. [#331 - FIX: Image picker is merged into a single component, updated avatars in Review Row](https://github.com/umutsevdi/hive1/pull/331) by umutsevdi
+5. [#361 - Format Code](https://github.com/umutsevdi/hive1/pull/361) by umutsevdi
 
