@@ -1,9 +1,16 @@
+# API Documentation
+
+EKLENECEK 
+
+---
+
 # Sample Usage Scenarios
 
 > Base URL used below: `https://hive1.umutsevdi.com/api`. All examples assume
 > the caller already authenticated and holds a JWT in the variable `$TOKEN`.
 
 ---
+
 
 ## 1. Personalized Service Feed with Recommendation Reasons *(post-M2)*
 
