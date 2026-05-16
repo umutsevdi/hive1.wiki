@@ -258,7 +258,7 @@ The full sequence is:
 - **Method:** `POST`
 - **URL:** `/api/handshake/review`
 
-**Scenario Description.** After a completed repair-café session, the
+**Scenario Description.** After a completed jam session, the
 seeker rates the provider on punctuality, friendliness and competence,
 flags whether the other side was a no-show, leaves a short message and
 optionally awards a badge. The server persists the review and returns it
