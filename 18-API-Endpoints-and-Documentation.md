@@ -26,7 +26,8 @@ springdoc:
    - **Swagger UI:** <http://localhost:8080/docs/swagger-ui.html>
    - **OpenAPI JSON:** <http://localhost:8080/docs/openapi>
 
-Both URLs are generated from the same `@RestController` annotations that drive the live deployment, so the local documentation is byte-for-byte consistent with the endpoints served at `https://hive1.umutsevdi.com/api`.
+Both URLs are generated from the same `@RestController` annotations that drive the live deployment.
+
 ---
 
 ## Sample Usage Scenarios
