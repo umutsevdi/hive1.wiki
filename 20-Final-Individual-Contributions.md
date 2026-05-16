@@ -86,6 +86,49 @@
 ## [Rumeysa Akgün İleri](https://github.com/rumeysaai)
 
 **Member:** Rumeysa Akgün İleri
+**Responsibilities:** Back-end, Front-end, Mobile
+
+**Main contributions:** Contributed to front-end development, mobile development (until milestone 1) and architecture decisions.
+
+**Code-related significant issues:**
+
+*Sprint 10 (Apr 20 – Apr 26)*
+
+- [Implement Guide Flow](https://github.com/umutsevdi/hive1/issues/107) (collaboration with Eylül)
+
+*Sprint 11 (Apr 27 – May 03)*
+
+- [Web service list should display description's first sentence] (https://github.com/umutsevdi/hive1/issues/305)
+- [Implement review listing on service detail page - web](https://github.com/umutsevdi/hive1/issues/307)
+- [Admin dashboard design](https://github.com/umutsevdi/hive1/issues/321)
+- [Admin dashboard implementation with mock data](https://github.com/umutsevdi/hive1/issues/332)
+
+*Sprint 12 — Milestone 3 (May 04 – May 10)*
+
+- [Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
+- [Onboarding flow pages implementation](https://github.com/umutsevdi/hive1/issues/333) (collaboration with Eylül)
+- [Onboarding flow implementation - web](https://github.com/umutsevdi/hive1/issues/334)
+- [Automatically login after registration](https://github.com/umutsevdi/hive1/issues/362)
+- [Automate UI Testing Flows](https://github.com/umutsevdi/hive1/issues/311)
+- [Expand Frontend Test Coverage](https://github.com/umutsevdi/hive1/issues/298) (collaboration with Selman)
+- [Check action button logic throughout the application](https://github.com/umutsevdi/hive1/issues/355) 
+
+**Management-related significant issues:**
+
+- Coordinated the final-presentation dataset together with the rest of the team: [Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
+
+**Reviewed & Merged & Closed Pull Requests**
+
+1. [#378 - Feature/ee/364/add role chip to reviews](https://github.com/umutsevdi/hive1/pull/378) by eylul-commits
+2. [#370 — Feature/ee/349/handshakes non completed button](https://github.com/umutsevdi/hive1/pull/370) by eylul-commits
+3. [#341 — FIX: Reviews should display user images on web version- Similar to mobile](https://github.com/umutsevdi/hive1/pull/341) by umutsevdi
+4. [#282 — Fix/ee/270/bug fixes](https://github.com/umutsevdi/hive1/pull/282) by umutsevdi
+5. [#240 — Refactor/ee/234/frontend refactor](https://github.com/umutsevdi/hive1/pull/240) by eylul-commits
+6. [#194 — Feature/us/163 164/service posting](https://github.com/umutsevdi/hive1/pull/194) by eylul-commits
+7. [#177 — Feature/us/avatar component](https://github.com/umutsevdi/hive1/pull/177) by umutsevdi
+8. [#160 — Feature/ee/159/add home page](https://github.com/umutsevdi/hive1/pull/160) by eylul-commits
+9. [#132 — Feature/ee/125/implement mobile service components](https://github.com/umutsevdi/hive1/pull/132) by eylul-commits
+10. [#126 — Feature/ee/60/improve map functionality](https://github.com/umutsevdi/hive1/pull/126) by eylul-commits
 
 
 ## [Selman Esat Doğan](https://github.com/Selman-Dogan)
