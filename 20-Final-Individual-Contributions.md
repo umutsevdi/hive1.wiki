@@ -213,12 +213,6 @@ server and GitHub pipelines.
 
 **Code-related significant issues:**
 
-*Sprint 10 (Apr 20 – Apr 26)*
-
-
-*Sprint 11 (Apr 27 – May 03)*
-
-
 *Sprint 12 — Milestone 3 (May 04 – May 10)*
 
 - [Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
