@@ -105,7 +105,8 @@ Use any of the following demo accounts at https://hive1.umutsevdi.com (or in the
 
 | Role | Email | Nickname | Password | Notes |
 |------|-------|----------|----------|-------|
-| Community member | `suzan@hive.local` | `suzan` | `hive1suzan` | Active on The Commons forum |
+| Community member | `suzan@hive.local` | `suzan` | `hive1suzan` | New Account |
+| Community member | `umut@hive.local` | `umut` | `hive1umut` | Has an active forum thread, offers services, has events and prior handshakes |
 | Admin / Moderator | `root@hive1.test` | `root` | `hive1rootuser` | Access to the Admin Panel |
 
 
