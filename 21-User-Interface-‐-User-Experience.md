@@ -9,8 +9,12 @@ Web and mobile interfaces were organized separately under the `/web` and `/mobil
 [Administration Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/AdminDashboardPage.tsx)
 
 [The Commons Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/CommonsPage.tsx)
+
 [Events Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/EventsPage.tsx)
+
 [Profile Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/ProfilePage.tsx)
+
 [Handshake Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/HandshakesPage.tsx)
+
 [Review Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/ReviewPage.tsx)
 
