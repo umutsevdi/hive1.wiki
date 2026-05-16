@@ -1,4 +1,4 @@
-# Individual Contributions
+# Individual Contributions (Between Milestone 2 and Final Presentation)
 
 ## [Eylül Erdinç](https://github.com/eylul-commits) 
 
