@@ -1,5 +1,3 @@
-# UI
-
 Web and mobile interfaces were organized separately under the `/web` and `/mobile` folders. Commonly used components, utilities, data types, assets and DTO files were centrally managed within the `/shared` folder.
 
 ## User Interface Design (Web)
