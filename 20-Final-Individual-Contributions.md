@@ -106,11 +106,11 @@ server and GitHub pipelines.
 - [#353 — Replace adminstration Mock data](	https://github.com/umutsevdi/hive1/issues/353)
 
 *Sprint 12 — Milestone 3 (May 04 – May 10)*
-— [#360 - Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
-— [#10 - Implement Semantic Tagging Support](https://github.com/umutsevdi/hive1/issues/10)
-— [#297 - Implement Reccomendation Algorithm Backend](https://github.com/umutsevdi/hive1/issues/297)
-— [#319 - Implement video support](https://github.com/umutsevdi/hive1/issues/319)
-— [#363 - Web home Page Redesign](https://github.com/umutsevdi/hive1/issues/363)
+- [#360 — Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
+- [#10 — Implement Semantic Tagging Support](https://github.com/umutsevdi/hive1/issues/10)
+- [#297 — Implement Reccomendation Algorithm Backend](https://github.com/umutsevdi/hive1/issues/297)
+- [#319 — Implement video support](https://github.com/umutsevdi/hive1/issues/319)
+- [#363 — Web home Page Redesign](https://github.com/umutsevdi/hive1/issues/363)
 
 *No Sprint (closed during the final milestone, unsprinted)*
 - [#214 — Implement Badge - front—end](https://github.com/umutsevdi/hive1/issues/214)
