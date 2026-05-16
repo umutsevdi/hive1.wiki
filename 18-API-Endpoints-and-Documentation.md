@@ -1,18 +1,39 @@
 # API Documentation
 
-EKLENECEK 
+The Hive backend is deployed and reachable at **`https://hive1.umutsevdi.com/api`**, but the **interactive Swagger / OpenAPI documentation is not exposed on the public deployment**.
+The Swagger UI and the raw OpenAPI specification are therefore served **locally only**, by the same Spring Boot application that runs in production. They are produced automatically by the `springdoc-openapi-starter-webmvc-ui` dependency (see `backend/Hive1/pom.xml`) and configured in `backend/Hive1/src/main/resources/application.yaml`:
+
+```yaml
+springdoc:
+  api-docs:
+    path: /docs/openapi
+  swagger-ui:
+    path: /docs/swagger-ui.html
+```
+
+### How to view the live API documentation locally
+
+1. Clone the repository and start the backend (and its Postgres database) with the provided Docker Compose file:
+   ```bash
+   cd backend/Hive1
+   docker compose up -d        # starts Postgres + Adminer
+   ./mvnw spring-boot:run      # starts the Hive API on :8080
+   ```
+2. Open one of the following URLs in a browser on the same machine:
+   - **Swagger UI:** <http://localhost:8080/docs/swagger-ui.html>
+   - **OpenAPI JSON:** <http://localhost:8080/docs/openapi>
+
+Both URLs are generated from the same `@RestController` annotations that drive the live deployment, so the local documentation is byte-for-byte consistent with the endpoints served at `https://hive1.umutsevdi.com/api`.
 
 ---
 
 # Sample Usage Scenarios
 
-> Base URL used below: `https://hive1.umutsevdi.com/api`. All examples assume
-> the caller already authenticated and holds a JWT in the variable `$TOKEN`.
+> All examples assume the caller already authenticated and holds a JWT in the variable `$TOKEN`.
 
 ---
 
-
-## 1. Personalized Service Feed with Recommendation Reasons *(post-M2)*
+## 1. Personalized Service Feed with Recommendation Reasons
 
 **Endpoint**
 - **Method:** `GET`
