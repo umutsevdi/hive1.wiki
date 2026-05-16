@@ -696,7 +696,7 @@ Command: `yarn workspace @hive1/web test:ui`
 
 ## 13. Known Limitations
 
-### Semantic Tag Coverage
+### 1. Semantic Tag Coverage - Narrow Tag Pool
 
 The semantic tag system is backed by a **local mirror of Wikidata**, populated at application boot rather than queried live per request. The pipeline has three pieces:
 
@@ -706,7 +706,7 @@ The semantic tag system is backed by a **local mirror of Wikidata**, populated a
 
 **Known limitation - narrow tag pool.** The 24 hard-coded root categories turned out to be a smaller seed than the user-facing variety of interests we wanted to support. As a result, the available tag pool is bounded and a few niche interests cannot be tagged with their most precise Wikidata QID. Users currently fall back to the closest available parent label. We believe that the semantic logic itself is sound: every persisted tag is a valid Wikidata entity, parent-child relationships (`parentId`) are preserved, and search/recommendation behave consistently across the mirror. Broadening coverage is a configuration change rather than an architectural one. However, we could not add more categories before the deadline
 
-### Reviewing a Service With Multiple Takers
+### 2. Reviewing a Service With Multiple Takers
 
 **Symptom.** When a service has had more than one completed handshake (multiple seekers have taken the same Offer), the **second taker's** attempt to submit a review via `POST /api/handshake/review` fails with HTTP 500.
 
