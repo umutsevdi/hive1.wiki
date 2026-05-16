@@ -2,7 +2,7 @@
 
 Web and mobile interfaces were organized separately under the `/web` and `/mobile` folders. Commonly used components, utilities, data types, assets and DTO files were centrally managed within the `/shared` folder.
 
-## User Interface Design Links (Web)
+## User Interface Design (Web)
 
 [Home Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/HomePage.tsx)
 
@@ -18,3 +18,4 @@ Web and mobile interfaces were organized separately under the `/web` and `/mobil
 
 [Review Page](https://github.com/umutsevdi/hive1/blob/master/apps/web/src/pages/ReviewPage.tsx)
 
+## User Interface Design (Mobile)
