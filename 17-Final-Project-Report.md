@@ -100,7 +100,7 @@
 ## 3. Demo Video
 
 - **Final Demo Video**
-  - YouTube (unlisted): *TO-DO*
+  - https://cdn.umutsevdi.com/hive1-final/Software-Development-as-Team.mp4  
 
 ---
 
