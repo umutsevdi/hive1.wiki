@@ -53,10 +53,10 @@ In the mobile interface, the relevant flow is selected to obtain information abo
 
 In the web interface, to obtain information about the flows, the “?” icon located at the bottom right of the relevant screen is clicked, and the detail screen opens as a pop-up.
 
-<img width="911" height="601" alt="Ekran Resmi 2026-05-16 20 59 14" src="https://github.com/user-attachments/assets/77fcc33b-8394-4700-8f60-4bab3009b06a" />
+<img width="100%" alt="Ekran Resmi 2026-05-16 20 59 14" src="https://github.com/user-attachments/assets/77fcc33b-8394-4700-8f60-4bab3009b06a" />
 
 ### Administration Dashboard (Web)
 
-<img width="966" height="639" alt="Ekran Resmi 2026-05-16 21 00 57" src="https://github.com/user-attachments/assets/7c6979b1-b896-46b2-bafb-5a2830009779" />
+<img width="100%" alt="Ekran Resmi 2026-05-16 21 00 57" src="https://github.com/user-attachments/assets/7c6979b1-b896-46b2-bafb-5a2830009779" />
 
 
