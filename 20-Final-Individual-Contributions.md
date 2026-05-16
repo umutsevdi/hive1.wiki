@@ -206,3 +206,38 @@ server and GitHub pipelines.
 ## [Selman Esat Doğan](https://github.com/Selman-Dogan)
 
 **Member:** Selman Esat Doğan
+
+**Responsibilities:** Back-end, Front-end, Mobile
+
+**Main contributions:** Contributed to front-end development, back-end development, mobile development.
+
+**Code-related significant issues:**
+
+*Sprint 10 (Apr 20 – Apr 26)*
+
+
+*Sprint 11 (Apr 27 – May 03)*
+
+
+*Sprint 12 — Milestone 3 (May 04 – May 10)*
+
+- [Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
+- [Event comments](https://github.com/umutsevdi/hive1/issues/315)
+- [Event comments - web](https://github.com/umutsevdi/hive1/issues/318)
+- [Event comments - backend](https://github.com/umutsevdi/hive1/issues/317)
+- [Event comments - mobile](https://github.com/umutsevdi/hive1/issues/316)
+- [Implement Privacy & Guideline Requirements](https://github.com/umutsevdi/hive1/issues/9)
+- [Questions & Answers should send notification](https://github.com/umutsevdi/hive1/issues/308)
+- [UI does not have "cancel post" button](https://github.com/umutsevdi/hive1/issues/329)
+- [fix:Review No-Show difference -mobile](https://github.com/umutsevdi/hive1/issues/339)
+- [Expand Frontend Test Coverage](https://github.com/umutsevdi/hive1/issues/298) (collaboration with Rumeysa)
+
+**Management-related significant issues:**
+
+- Coordinated the final-presentation dataset together with the rest of the team: [Prepare data for the final presentation](https://github.com/umutsevdi/hive1/issues/360)
+
+**Reviewed & Merged & Closed Pull Requests**
+
+1. [#379 - e2e test fix](https://github.com/umutsevdi/hive1/pull/379) by rumeysaai
+2. [#377 — Testing/ra/311/UI tests](https://github.com/umutsevdi/hive1/pull/377) by rumeysaai
+
