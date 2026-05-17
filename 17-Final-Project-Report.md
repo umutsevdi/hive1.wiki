@@ -544,7 +544,34 @@ The API is documented live via **Springdoc-OpenAPI**.
 | | `DELETE`| `/event/{eventId}/leave` | `leaveEvent` | `eventId` (Path, int64) | `OK` |
 | | `POST` | `/event/{id}/question` | `askQuestion_1` | `id` (Path), `QuestionRequest` | `Object {key, value}` |
 | | `PUT` | `/event/{id}/question` | `answer_1` | `id` (Path), `AnswerRequest` | `OK` |
-| **Chat System** | `GET` | `/chat/handshake/{handshakeId}`| `getChatByHandshake` | `handshakeId` (Path, int64
+| **Chat System** | `GET` | `/chat/handshake/{handshakeId}`| `getChatByHandshake` | `handshakeId` (Path, int64) | `ChatResponse` |
+| | `POST` | `/chat/{chatId}/message` | `sendMessage` | `chatId` (Path), `ChatMessageRequest` | `ChatMessageResponse` |
+| | `GET` | `/chat/{chatId}/messages` | `getMessages` | `chatId` (Path, int64) | `array<ChatMessageResponse>` |
+| | `PUT` | `/chat/{chatId}/read` | `markAsRead_1` | `chatId` (Path, int64) | `OK` |
+| | `GET` | `/chat/unread` | `getUnreadCount_1` | None | `int64` (Count) |
+| **Semantic Tags** | `GET` | `/tag/{id}` | `getEntityById` | `id` (Path, string/QID) | `TagDTO` |
+| | `GET` | `/tag/search` | `search` (Wikidata autocomplete)| `q` (Query), `limit` (Query) | `array<TagDTO>` |
+| **Notifications** | `GET` | `/inbox` | `getUserNotifications` | None | `array<NotificationResponse>` |
+| | `GET` | `/inbox/count` | `getUnreadCount` | None | `int64` (Count) |
+| | `PUT` | `/inbox/{notificationId}/read`| `markAsRead` | `notificationId` (Path, int64)| `OK` |
+| | `PUT` | `/inbox/read-all` | `markAllAsRead` | None | `OK` |
+| **Reporting** | `POST` | `/report` | `send` (Report content/user) | `SendReportRequest` (Body) | `OK` |
+| **Gamification** | `GET` | `/badges` | `getBadgesSince` | None | `array<int32>` |
+| | `POST` | `/badges` | `sendBadges` | `BadgeRequest` (Body) | `OK` |
+| | `GET` | `/badges/user/{id}` | `getUserBadges` | `id` (Path, int64) | `Map<string, int64>` |
+| **Admin Operations**| `GET` | `/admin/user` | `getAllUsers` | None | `array<AdminUserRecord>` |
+| | `GET` | `/admin/user/{userId}` | `setUser` (Update Role/Active status)| `userId` (Path), `active`, `role` | `OK` |
+| | `GET` | `/admin/user/{userId}/warnings`| `getUserWarnings` | `userId` (Path, int64) | `array<AdminWarningRecord>` |
+| | `POST` | `/admin/user/{userId}/warn` | `warnUser` | `userId` (Path), `WarnUserRequest`| `OK` |
+| | `GET` | `/admin/service` | `getActiveServices` | None | `array<AdminServiceRecord>` |
+| | `GET` | `/admin/service/{serviceId}`| `closeService` (Force close) | `serviceId` (Path), `cancelled` | `OK` |
+| | `GET` | `/admin/handshake` | `getActiveHandshakes` | None | `array<AdminHandshakeRecord>` |
+| | `GET` | `/admin/forum-post/{id}` | `getForumPostInfo` | `id` (Path, int64) | `Map<string, int64>` |
+| | `GET` | `/admin/timebank` | `getCompletedTransactions` | None | `array<AdminTimebankRecord>`|
+| | `GET` | `/admin/report` | `getReports` (View open reports) | None | `array<AdminReportRecord>` |
+| | `PUT` | `/admin/report/{reportId}` | `resolveReport` (Take action) | `reportId` (Path), `status`, `resolution` | `OK` |
+| | `DELETE`| `/admin/content` | `deleteContent` (Moderation) | `targetId` (Query), `targetType` | `OK` |
+| **Geocoding** | `GET` | `/geo/reverse` | `reverse` (OSM Nominatim bridge)| `lat` (Query), `lon` (Query) | `Map<string, string>` |
 
 ---
 
