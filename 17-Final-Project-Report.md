@@ -489,9 +489,62 @@ Messages are shown only as toast notifications.
 
 ## 11. API Documentation
 
-The API is documented live via **Springdoc-OpenAPI**. When the backend is running:
+The API is documented live via **Springdoc-OpenAPI**.
 
-DEĞİŞECEK
+## 11.1. API Endpoints (Routes & Operations)
+
+| Controller | Method | Path | Operation ID / Functional Scope | Parameters / Body | Response (200) |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **Authentication** | `POST` | `/auth/register` | `register` (User registration) | `RegisterRequest` (Body) | `string` (Token) |
+| | `POST` | `/auth/login` | `login` (User authentication) | `AuthRequest` (Body) | `AuthResponse` |
+| | `GET` | `/auth/renew` | `login_1` (Renew JWT token) | `Authorization` (Header) | `AuthResponse` |
+| | `POST` | `/auth/onboarding/complete` | `completeOnboarding` | `Authorization` (Header) | `OK` |
+| **User Profile** | `PUT` | `/user` | `updateUser` | `UpdateUserRequest` (Body) | `UserProfileResponse` |
+| | `DELETE` | `/user` | `deleteUser` | None | `OK` |
+| | `GET` | `/user/{id}` | `getUserById` | `id` (Path, int64) | `UserProfileResponse` |
+| | `GET` | `/user/{id}/preview` | `getUserPreviewById` | `id` (Path, int64) | `UserPreviewResponse` |
+| | `POST` | `/user/avatars` | `getAvatarsOf` | `array<int64>` (Body) | `Map<string, AvatarResponse>` |
+| | `GET` | `/user/warnings` | `getMyWarnings` | None | `array<AdminWarningRecord>` |
+| **TimeBank** | `GET` | `/user/timebank` | `getRecentTransactions` | None | `array<TimebankResponse>` |
+| | `GET` | `/user/timebank/summary` | `getTimeBankReport` | None | `TimebankReport` |
+| **Services** | `POST` | `/service` | `newService` (Create Offer/Request) | `CreateServiceRequest` (Body) | `ServiceResponse` |
+| | `GET` | `/service/{id}` | `getService` | `id` (Path, int64) | `ServiceResponse` |
+| | `PUT` | `/service/{id}` | `update` | `id` (Path), `UpdateServiceRequest` | `ServiceResponse` |
+| | `DELETE` | `/service/{id}` | `cancel` | `id` (Path), `cancelled` (Query, bool) | `OK` |
+| | `POST` | `/service/search` | `getAllServicesBy` | `ServiceQuery` (Body) | `PageResponseServiceListResponse` |
+| | `GET` | `/service/owner/{id}` | `getUserServices` | `id` (Path), `all` (Query, bool) | `array<ServiceListResponse>` |
+| | `GET` | `/service/map` | `getMapServices` | None | `array<ServiceMapResponse>` |
+| | `GET` | `/service/feed` | `getFeed` (Personalized discovery) | `offset`, `limit`, `userGeohash` (Query) | `PageResponseServiceListResponse` |
+| | `GET` | `/service/feed/{serviceId}` | `getFeed_1` (Recommendation Reason) | `serviceId` (Path), `userGeohash` (Query) | `RecommendationReasonResponse` |
+| **Service Q&A** | `POST` | `/service/{id}/question` | `askQuestion` | `id` (Path), `QuestionRequest` | `Object {key, value}` |
+| | `PUT` | `/service/{id}/question` | `answer` | `id` (Path), `AnswerRequest` | `OK` |
+| **Handshake Flow** | `POST` | `/handshake/{serviceId}` | `sendHandshakeRequest` | `serviceId` (Path, int64) | `HandshakeResponse` |
+| | `POST` | `/handshake/start/{handshakeId}`| `startHandshake` | `handshakeId` (Path, int64) | `OK` |
+| | `PUT` | `/handshake/{handshakeId}` | `suggestDate` (Negotiation) | `handshakeId` (Path), `date` (Query) | `OK` |
+| | `PUT` | `/handshake/{handshakeId}/respond`| `respondToDateRequest` | `handshakeId` (Path), `decision` (Query) | `OK` |
+| | `DELETE`| `/handshake/{handshakeId}` | `withdrawHandshake` | `handshakeId` (Path, int64) | `OK` |
+| | `DELETE`| `/handshake/{handshakeId}/reject` | `rejectHandshake` | `handshakeId` (Path, int64) | `OK` |
+| | `GET` | `/handshake` | `getUserHandshakes` | None | `array<HandshakeResponse>` |
+| **Reviews** | `POST` | `/handshake/review` | `sendReview` | `ReviewRequest` (Body) | `ReviewResponse` |
+| | `GET` | `/handshake/review/user/{id}` | `getUserReviews` | `id` (Path, int64) | `array<ReviewResponse>` |
+| | `GET` | `/handshake/review/service/{id}`| `getServiceReviews` | `id` (Path, int64) | `array<ReviewResponse>` |
+| **The Commons Forum**| `GET` | `/forum` | `getAllForums` | `offset`, `limit` (Query) | `PageResponseForumResponse` |
+| | `POST` | `/forum` | `newForum` | `ForumRequest` (Body) | `ForumDTO` |
+| | `GET` | `/forum/{id}` | `getForum` | `id` (Path, int64) | `ForumDTO` |
+| | `PUT` | `/forum/{id}` | `updateForum` | `id` (Path), `ForumRequest` | `ForumDTO` |
+| | `PUT` | `/forum/{id}/close` | `closeForum` | `id` (Path, int64) | `OK` |
+| | `POST` | `/forum/{id}/reply` | `reply` | `id` (Path), `ReplyRequest` | `ForumMessageResponse` |
+| **Community Events**| `GET` | `/event` | `getEvents` | `offset`, `limit` (Query) | `PageResponseEventListResponse` |
+| | `POST` | `/event` | `createEvent` | `CreateEventRequest` (Body) | `EventResponse` |
+| | `GET` | `/event/{eventId}` | `getEventById` | `eventId` (Path, int64) | `EventResponse` |
+| | `PUT` | `/event/{eventId}` | `updateEvent` | `eventId` (Path), `UpdateEventRequest` | `EventResponse` |
+| | `DELETE`| `/event/{eventId}` | `cancelEvent` | `eventId` (Path, int64) | `OK` |
+| | `POST` | `/event/{id}/comment` | `comment` | `id` (Path), `EventCommentRequest` | `EventCommentResponse` |
+| | `POST` | `/event/{eventId}/attend` | `joinEvent` | `eventId` (Path, int64) | `OK` |
+| | `DELETE`| `/event/{eventId}/leave` | `leaveEvent` | `eventId` (Path, int64) | `OK` |
+| | `POST` | `/event/{id}/question` | `askQuestion_1` | `id` (Path), `QuestionRequest` | `Object {key, value}` |
+| | `PUT` | `/event/{id}/question` | `answer_1` | `id` (Path), `AnswerRequest` | `OK` |
+| **Chat System** | `GET` | `/chat/handshake/{handshakeId}`| `getChatByHandshake` | `handshakeId` (Path, int64
 
 ---
 
